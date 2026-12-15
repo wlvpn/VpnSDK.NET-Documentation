@@ -130,6 +130,9 @@
                             <a href="VpnSDK.DataTransferEventArgs.html" title="DataTransferEventArgs" class="">DataTransferEventArgs</a>
                           </li>
                           <li class="">
+                            <a href="VpnSDK.DcoNotSupportedException.html" title="DcoNotSupportedException" class="">DcoNotSupportedException</a>
+                          </li>
+                          <li class="">
                             <a href="VpnSDK.DnsConfigurationException.html" title="DnsConfigurationException" class="">DnsConfigurationException</a>
                           </li>
                           <li class="">
@@ -178,7 +181,13 @@
                             <a href="VpnSDK.OAuthException.html" title="OAuthException" class="">OAuthException</a>
                           </li>
                           <li class="">
+                            <a href="VpnSDK.OpenVPNAdapterException.html" title="OpenVPNAdapterException" class="">OpenVPNAdapterException</a>
+                          </li>
+                          <li class="">
                             <a href="VpnSDK.OpenVpnConnectionConfigurationBuilder.html" title="OpenVpnConnectionConfigurationBuilder" class="">OpenVpnConnectionConfigurationBuilder</a>
+                          </li>
+                          <li class="">
+                            <a href="VpnSDK.QuantumEncryptionKeyExchangeException.html" title="QuantumEncryptionKeyExchangeException" class="">QuantumEncryptionKeyExchangeException</a>
                           </li>
                           <li class="">
                             <a href="VpnSDK.RasConnectionConfigurationBuilder.html" title="RasConnectionConfigurationBuilder" class="">RasConnectionConfigurationBuilder</a>
@@ -295,6 +304,9 @@
                             <a href="VpnSDK.DTO.OpenVpnConfiguration.html" title="OpenVpnConfiguration" class="">OpenVpnConfiguration</a>
                           </li>
                           <li class="">
+                            <a href="VpnSDK.DTO.QuantumEncryptionDiagnostics.html" title="QuantumEncryptionDiagnostics" class="">QuantumEncryptionDiagnostics</a>
+                          </li>
+                          <li class="">
                             <a href="VpnSDK.DTO.RasConfiguration.html" title="RasConfiguration" class="">RasConfiguration</a>
                           </li>
                           <li class="">
@@ -341,6 +353,9 @@
                           </li>
                           <li class="">
                             <a href="VpnSDK.Enums.OpenVpnCipherType.html" title="OpenVpnCipherType" class="">OpenVpnCipherType</a>
+                          </li>
+                          <li class="">
+                            <a href="VpnSDK.Enums.OpenVpnConnectionMode.html" title="OpenVpnConnectionMode" class="">OpenVpnConnectionMode</a>
                           </li>
                           <li class="">
                             <a href="VpnSDK.Enums.OpenVpnLogLevel.html" title="OpenVpnLogLevel" class="">OpenVpnLogLevel</a>
@@ -472,6 +487,11 @@
       <h4><a class="xref" href="VpnSDK.DataTransferEventArgs.html">DataTransferEventArgs</a></h4>
       <section><p>Holds the VPN network data transfer information.</p>
 </section>
+      <h4><a class="xref" href="VpnSDK.DcoNotSupportedException.html">DcoNotSupportedException</a></h4>
+      <section><p>Exception DcoNotSupportedException. Thrown when the DCO driver cannot be installed because
+the current platform does not meet the requirements: Windows 10 20H1 (build 19041) or higher,
+running in a 64-bit process. x86 processes are not supported regardless of OS architecture.</p>
+</section>
       <h4><a class="xref" href="VpnSDK.DnsConfigurationException.html">DnsConfigurationException</a></h4>
       <section><p>Represents an exception thrown when there is a DNS configuration issue.</p>
 </section>
@@ -520,8 +540,15 @@
       <h4><a class="xref" href="VpnSDK.OAuthException.html">OAuthException</a></h4>
       <section><p>Exception OAuthException. Fired when SDK is unable to refresh the access token.</p>
 </section>
+      <h4><a class="xref" href="VpnSDK.OpenVPNAdapterException.html">OpenVPNAdapterException</a></h4>
+      <section><p>Exception OpenVPNAdapterException. Fired when an OpenVPN adapter is not installed or not working correctly.</p>
+</section>
       <h4><a class="xref" href="VpnSDK.OpenVpnConnectionConfigurationBuilder.html">OpenVpnConnectionConfigurationBuilder</a></h4>
       <section><p>Class OpenVpnConnectionConfigurationBuilder. Builder for an OpenVPN <a class="xref" href="VpnSDK.Interfaces.IConnectionConfiguration.html">IConnectionConfiguration</a> object.</p>
+</section>
+      <h4><a class="xref" href="VpnSDK.QuantumEncryptionKeyExchangeException.html">QuantumEncryptionKeyExchangeException</a></h4>
+      <section><p>Thrown when the post-quantum key exchange fails and the connection is torn down
+per the <a class="xref" href="VpnSDK.DTO.WireguardConfiguration.html#VpnSDK_DTO_WireguardConfiguration_DisconnectOnPqcFailure">DisconnectOnPqcFailure</a> setting.</p>
 </section>
       <h4><a class="xref" href="VpnSDK.RasConnectionConfigurationBuilder.html">RasConnectionConfigurationBuilder</a></h4>
       <section><p>Class RasConnectionConfigurationBuilder. Builder for a RAS-based <a class="xref" href="VpnSDK.Interfaces.IConnectionConfiguration.html">IConnectionConfiguration</a> object.</p>

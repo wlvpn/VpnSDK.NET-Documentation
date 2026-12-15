@@ -130,6 +130,9 @@
                             <a href="VpnSDK.DataTransferEventArgs.html" title="DataTransferEventArgs" class="">DataTransferEventArgs</a>
                           </li>
                           <li class="">
+                            <a href="VpnSDK.DcoNotSupportedException.html" title="DcoNotSupportedException" class="">DcoNotSupportedException</a>
+                          </li>
+                          <li class="">
                             <a href="VpnSDK.DnsConfigurationException.html" title="DnsConfigurationException" class="">DnsConfigurationException</a>
                           </li>
                           <li class="">
@@ -178,7 +181,13 @@
                             <a href="VpnSDK.OAuthException.html" title="OAuthException" class="">OAuthException</a>
                           </li>
                           <li class="">
+                            <a href="VpnSDK.OpenVPNAdapterException.html" title="OpenVPNAdapterException" class="">OpenVPNAdapterException</a>
+                          </li>
+                          <li class="">
                             <a href="VpnSDK.OpenVpnConnectionConfigurationBuilder.html" title="OpenVpnConnectionConfigurationBuilder" class="">OpenVpnConnectionConfigurationBuilder</a>
+                          </li>
+                          <li class="">
+                            <a href="VpnSDK.QuantumEncryptionKeyExchangeException.html" title="QuantumEncryptionKeyExchangeException" class="">QuantumEncryptionKeyExchangeException</a>
                           </li>
                           <li class="">
                             <a href="VpnSDK.RasConnectionConfigurationBuilder.html" title="RasConnectionConfigurationBuilder" class="">RasConnectionConfigurationBuilder</a>
@@ -295,6 +304,9 @@
                             <a href="VpnSDK.DTO.OpenVpnConfiguration.html" title="OpenVpnConfiguration" class="">OpenVpnConfiguration</a>
                           </li>
                           <li class="">
+                            <a href="VpnSDK.DTO.QuantumEncryptionDiagnostics.html" title="QuantumEncryptionDiagnostics" class="">QuantumEncryptionDiagnostics</a>
+                          </li>
+                          <li class="">
                             <a href="VpnSDK.DTO.RasConfiguration.html" title="RasConfiguration" class="">RasConfiguration</a>
                           </li>
                           <li class="">
@@ -341,6 +353,9 @@
                           </li>
                           <li class="">
                             <a href="VpnSDK.Enums.OpenVpnCipherType.html" title="OpenVpnCipherType" class="">OpenVpnCipherType</a>
+                          </li>
+                          <li class="">
+                            <a href="VpnSDK.Enums.OpenVpnConnectionMode.html" title="OpenVpnConnectionMode" class="">OpenVpnConnectionMode</a>
                           </li>
                           <li class="">
                             <a href="VpnSDK.Enums.OpenVpnLogLevel.html" title="OpenVpnLogLevel" class="">OpenVpnLogLevel</a>
@@ -651,6 +666,60 @@
     <tbody>
       <tr>
         <td><span class="xref">NetworkConnectionType</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
+  <a id="VpnSDK_Interfaces_IConnectionInfo_QuantumEncryptionError_" data-uid="VpnSDK.Interfaces.IConnectionInfo.QuantumEncryptionError*"></a>
+  <h4 id="VpnSDK_Interfaces_IConnectionInfo_QuantumEncryptionError" data-uid="VpnSDK.Interfaces.IConnectionInfo.QuantumEncryptionError">QuantumEncryptionError</h4>
+  <div class="markdown level1 summary"><p>Gets the exception from the post-quantum key exchange when <a class="xref" href="VpnSDK.Interfaces.IConnectionInfo.html#VpnSDK_Interfaces_IConnectionInfo_QuantumEncryptionStatus">QuantumEncryptionStatus</a>
+is <see cref="!:OperationStatus.Failed"></see>. <code>null</code> otherwise.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">Exception QuantumEncryptionError { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Exception</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
+  <a id="VpnSDK_Interfaces_IConnectionInfo_QuantumEncryptionStatus_" data-uid="VpnSDK.Interfaces.IConnectionInfo.QuantumEncryptionStatus*"></a>
+  <h4 id="VpnSDK_Interfaces_IConnectionInfo_QuantumEncryptionStatus" data-uid="VpnSDK.Interfaces.IConnectionInfo.QuantumEncryptionStatus">QuantumEncryptionStatus</h4>
+  <div class="markdown level1 summary"><p>Gets the status of the post-quantum key exchange for this connection, or <code>null</code> if
+post-quantum encryption was not requested for this connection.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">OperationStatus? QuantumEncryptionStatus { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Nullable</span>&lt;<span class="xref">OperationStatus</span>&gt;</td>
         <td></td>
       </tr>
     </tbody>

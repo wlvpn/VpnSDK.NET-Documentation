@@ -130,6 +130,9 @@
                             <a href="VpnSDK.DataTransferEventArgs.html" title="DataTransferEventArgs" class="">DataTransferEventArgs</a>
                           </li>
                           <li class="">
+                            <a href="VpnSDK.DcoNotSupportedException.html" title="DcoNotSupportedException" class="">DcoNotSupportedException</a>
+                          </li>
+                          <li class="">
                             <a href="VpnSDK.DnsConfigurationException.html" title="DnsConfigurationException" class="">DnsConfigurationException</a>
                           </li>
                           <li class="">
@@ -178,7 +181,13 @@
                             <a href="VpnSDK.OAuthException.html" title="OAuthException" class="">OAuthException</a>
                           </li>
                           <li class="">
+                            <a href="VpnSDK.OpenVPNAdapterException.html" title="OpenVPNAdapterException" class="">OpenVPNAdapterException</a>
+                          </li>
+                          <li class="">
                             <a href="VpnSDK.OpenVpnConnectionConfigurationBuilder.html" title="OpenVpnConnectionConfigurationBuilder" class="">OpenVpnConnectionConfigurationBuilder</a>
+                          </li>
+                          <li class="">
+                            <a href="VpnSDK.QuantumEncryptionKeyExchangeException.html" title="QuantumEncryptionKeyExchangeException" class="">QuantumEncryptionKeyExchangeException</a>
                           </li>
                           <li class="">
                             <a href="VpnSDK.RasConnectionConfigurationBuilder.html" title="RasConnectionConfigurationBuilder" class="">RasConnectionConfigurationBuilder</a>
@@ -295,6 +304,9 @@
                             <a href="VpnSDK.DTO.OpenVpnConfiguration.html" title="OpenVpnConfiguration" class="">OpenVpnConfiguration</a>
                           </li>
                           <li class="">
+                            <a href="VpnSDK.DTO.QuantumEncryptionDiagnostics.html" title="QuantumEncryptionDiagnostics" class="">QuantumEncryptionDiagnostics</a>
+                          </li>
+                          <li class="">
                             <a href="VpnSDK.DTO.RasConfiguration.html" title="RasConfiguration" class="">RasConfiguration</a>
                           </li>
                           <li class="">
@@ -341,6 +353,9 @@
                           </li>
                           <li class="">
                             <a href="VpnSDK.Enums.OpenVpnCipherType.html" title="OpenVpnCipherType" class="">OpenVpnCipherType</a>
+                          </li>
+                          <li class="">
+                            <a href="VpnSDK.Enums.OpenVpnConnectionMode.html" title="OpenVpnConnectionMode" class="">OpenVpnConnectionMode</a>
                           </li>
                           <li class="">
                             <a href="VpnSDK.Enums.OpenVpnLogLevel.html" title="OpenVpnLogLevel" class="">OpenVpnLogLevel</a>
@@ -701,6 +716,53 @@
         <td><span class="xref">System.Boolean</span></td>
         <td><span class="parametername">automaticallyRefresh</span></td>
         <td><p>If set to true, SDK will automatically update OAuth Refresh Token.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="VpnSDK.SDKBuilder-1.html">SDKBuilder</a>&lt;T&gt;</td>
+        <td><p>a builder instance.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
+  <a id="VpnSDK_SDKBuilder_1_SetAutoReconnectOnUnexpectedDisconnect_" data-uid="VpnSDK.SDKBuilder`1.SetAutoReconnectOnUnexpectedDisconnect*"></a>
+  <h4 id="VpnSDK_SDKBuilder_1_SetAutoReconnectOnUnexpectedDisconnect_System_Boolean_" data-uid="VpnSDK.SDKBuilder`1.SetAutoReconnectOnUnexpectedDisconnect(System.Boolean)">SetAutoReconnectOnUnexpectedDisconnect(Boolean)</h4>
+  <div class="markdown level1 summary"><p>Sets whether the SDK automatically reconnects when the VPN connection drops unexpectedly
+(for example after the machine wakes from sleep). A disconnect requested through
+<a class="xref" href="VpnSDK.Interfaces.ISDK.html#VpnSDK_Interfaces_ISDK_Disconnect">Disconnect()</a> never triggers a reconnect. Enabled by default.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SDKBuilder&lt;T&gt; SetAutoReconnectOnUnexpectedDisconnect(bool value)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td><span class="parametername">value</span></td>
+        <td><p>False to leave the connection disconnected after an unexpected drop.</p>
 </td>
       </tr>
     </tbody>

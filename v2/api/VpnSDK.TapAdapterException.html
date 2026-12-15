@@ -130,6 +130,9 @@
                             <a href="VpnSDK.DataTransferEventArgs.html" title="DataTransferEventArgs" class="">DataTransferEventArgs</a>
                           </li>
                           <li class="">
+                            <a href="VpnSDK.DcoNotSupportedException.html" title="DcoNotSupportedException" class="">DcoNotSupportedException</a>
+                          </li>
+                          <li class="">
                             <a href="VpnSDK.DnsConfigurationException.html" title="DnsConfigurationException" class="">DnsConfigurationException</a>
                           </li>
                           <li class="">
@@ -178,7 +181,13 @@
                             <a href="VpnSDK.OAuthException.html" title="OAuthException" class="">OAuthException</a>
                           </li>
                           <li class="">
+                            <a href="VpnSDK.OpenVPNAdapterException.html" title="OpenVPNAdapterException" class="">OpenVPNAdapterException</a>
+                          </li>
+                          <li class="">
                             <a href="VpnSDK.OpenVpnConnectionConfigurationBuilder.html" title="OpenVpnConnectionConfigurationBuilder" class="">OpenVpnConnectionConfigurationBuilder</a>
+                          </li>
+                          <li class="">
+                            <a href="VpnSDK.QuantumEncryptionKeyExchangeException.html" title="QuantumEncryptionKeyExchangeException" class="">QuantumEncryptionKeyExchangeException</a>
                           </li>
                           <li class="">
                             <a href="VpnSDK.RasConnectionConfigurationBuilder.html" title="RasConnectionConfigurationBuilder" class="">RasConnectionConfigurationBuilder</a>
@@ -295,6 +304,9 @@
                             <a href="VpnSDK.DTO.OpenVpnConfiguration.html" title="OpenVpnConfiguration" class="">OpenVpnConfiguration</a>
                           </li>
                           <li class="">
+                            <a href="VpnSDK.DTO.QuantumEncryptionDiagnostics.html" title="QuantumEncryptionDiagnostics" class="">QuantumEncryptionDiagnostics</a>
+                          </li>
+                          <li class="">
                             <a href="VpnSDK.DTO.RasConfiguration.html" title="RasConfiguration" class="">RasConfiguration</a>
                           </li>
                           <li class="">
@@ -341,6 +353,9 @@
                           </li>
                           <li class="">
                             <a href="VpnSDK.Enums.OpenVpnCipherType.html" title="OpenVpnCipherType" class="">OpenVpnCipherType</a>
+                          </li>
+                          <li class="">
+                            <a href="VpnSDK.Enums.OpenVpnConnectionMode.html" title="OpenVpnConnectionMode" class="">OpenVpnConnectionMode</a>
                           </li>
                           <li class="">
                             <a href="VpnSDK.Enums.OpenVpnLogLevel.html" title="OpenVpnLogLevel" class="">OpenVpnLogLevel</a>
@@ -445,6 +460,7 @@
     <div class="level1"><a class="xref" href="VpnSDK.BaseSDKException.html">BaseSDKException</a></div>
     <div class="level2"><a class="xref" href="VpnSDK.VpnException.html">VpnException</a></div>
     <div class="level3"><span class="xref">TapAdapterException</span></div>
+      <div class="level4"><a class="xref" href="VpnSDK.OpenVPNAdapterException.html">OpenVPNAdapterException</a></div>
   </div>
   <h6><strong>Namespace</strong>: <a class="xref" href="VpnSDK.html">VpnSDK</a></h6>
   <h6><strong>Assembly</strong>: cs.temp.dll.dll</h6>
@@ -457,13 +473,13 @@
   
   
   <a id="VpnSDK_TapAdapterException__ctor_" data-uid="VpnSDK.TapAdapterException.#ctor*"></a>
-  <h4 id="VpnSDK_TapAdapterException__ctor_System_String_" data-uid="VpnSDK.TapAdapterException.#ctor(System.String)">TapAdapterException(String)</h4>
+  <h4 id="VpnSDK_TapAdapterException__ctor_System_String_ErrorType_" data-uid="VpnSDK.TapAdapterException.#ctor(System.String,ErrorType)">TapAdapterException(String, ErrorType)</h4>
   <div class="markdown level1 summary"><p>Initializes a new instance of the <a class="xref" href="VpnSDK.TapAdapterException.html">TapAdapterException</a> class.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
   <h5 class="decalaration">Declaration</h5>
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public TapAdapterException(string message)</code></pre>
+    <pre><code class="lang-csharp hljs">public TapAdapterException(string message, ErrorType type = null)</code></pre>
   </div>
   <h5 class="parameters">Parameters</h5>
   <table class="table table-bordered table-striped table-condensed">
@@ -481,18 +497,24 @@
         <td><p>The message.</p>
 </td>
       </tr>
+      <tr>
+        <td><span class="xref">ErrorType</span></td>
+        <td><span class="parametername">type</span></td>
+        <td><p>The error type. Defaults to <see cref="!:ErrorType.TAPAdapterError"></see>.</p>
+</td>
+      </tr>
     </tbody>
   </table>
   
   
   <a id="VpnSDK_TapAdapterException__ctor_" data-uid="VpnSDK.TapAdapterException.#ctor*"></a>
-  <h4 id="VpnSDK_TapAdapterException__ctor_System_String_Exception_" data-uid="VpnSDK.TapAdapterException.#ctor(System.String,Exception)">TapAdapterException(String, Exception)</h4>
+  <h4 id="VpnSDK_TapAdapterException__ctor_System_String_Exception_ErrorType_" data-uid="VpnSDK.TapAdapterException.#ctor(System.String,Exception,ErrorType)">TapAdapterException(String, Exception, ErrorType)</h4>
   <div class="markdown level1 summary"><p>Initializes a new instance of the <a class="xref" href="VpnSDK.TapAdapterException.html">TapAdapterException</a> class.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
   <h5 class="decalaration">Declaration</h5>
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public TapAdapterException(string message, Exception inner)</code></pre>
+    <pre><code class="lang-csharp hljs">public TapAdapterException(string message, Exception inner, ErrorType type = null)</code></pre>
   </div>
   <h5 class="parameters">Parameters</h5>
   <table class="table table-bordered table-striped table-condensed">
@@ -514,6 +536,12 @@
         <td><span class="xref">Exception</span></td>
         <td><span class="parametername">inner</span></td>
         <td><p>The inner exception.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">ErrorType</span></td>
+        <td><span class="parametername">type</span></td>
+        <td><p>The error type. Defaults to <see cref="!:ErrorType.TAPAdapterError"></see>.</p>
 </td>
       </tr>
     </tbody>
