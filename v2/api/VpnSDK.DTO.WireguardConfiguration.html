@@ -130,6 +130,9 @@
                             <a href="VpnSDK.DataTransferEventArgs.html" title="DataTransferEventArgs" class="">DataTransferEventArgs</a>
                           </li>
                           <li class="">
+                            <a href="VpnSDK.DcoNotSupportedException.html" title="DcoNotSupportedException" class="">DcoNotSupportedException</a>
+                          </li>
+                          <li class="">
                             <a href="VpnSDK.DnsConfigurationException.html" title="DnsConfigurationException" class="">DnsConfigurationException</a>
                           </li>
                           <li class="">
@@ -178,7 +181,13 @@
                             <a href="VpnSDK.OAuthException.html" title="OAuthException" class="">OAuthException</a>
                           </li>
                           <li class="">
+                            <a href="VpnSDK.OpenVPNAdapterException.html" title="OpenVPNAdapterException" class="">OpenVPNAdapterException</a>
+                          </li>
+                          <li class="">
                             <a href="VpnSDK.OpenVpnConnectionConfigurationBuilder.html" title="OpenVpnConnectionConfigurationBuilder" class="">OpenVpnConnectionConfigurationBuilder</a>
+                          </li>
+                          <li class="">
+                            <a href="VpnSDK.QuantumEncryptionKeyExchangeException.html" title="QuantumEncryptionKeyExchangeException" class="">QuantumEncryptionKeyExchangeException</a>
                           </li>
                           <li class="">
                             <a href="VpnSDK.RasConnectionConfigurationBuilder.html" title="RasConnectionConfigurationBuilder" class="">RasConnectionConfigurationBuilder</a>
@@ -295,6 +304,9 @@
                             <a href="VpnSDK.DTO.OpenVpnConfiguration.html" title="OpenVpnConfiguration" class="">OpenVpnConfiguration</a>
                           </li>
                           <li class="">
+                            <a href="VpnSDK.DTO.QuantumEncryptionDiagnostics.html" title="QuantumEncryptionDiagnostics" class="">QuantumEncryptionDiagnostics</a>
+                          </li>
+                          <li class="">
                             <a href="VpnSDK.DTO.RasConfiguration.html" title="RasConfiguration" class="">RasConfiguration</a>
                           </li>
                           <li class="active">
@@ -341,6 +353,9 @@
                           </li>
                           <li class="">
                             <a href="VpnSDK.Enums.OpenVpnCipherType.html" title="OpenVpnCipherType" class="">OpenVpnCipherType</a>
+                          </li>
+                          <li class="">
+                            <a href="VpnSDK.Enums.OpenVpnConnectionMode.html" title="OpenVpnConnectionMode" class="">OpenVpnConnectionMode</a>
                           </li>
                           <li class="">
                             <a href="VpnSDK.Enums.OpenVpnLogLevel.html" title="OpenVpnLogLevel" class="">OpenVpnLogLevel</a>
@@ -501,6 +516,71 @@
   <h5 class="decalaration">Declaration</h5>
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public string ConnectionName { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.String</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
+  <a id="VpnSDK_DTO_WireguardConfiguration_DisconnectOnPqcFailure_" data-uid="VpnSDK.DTO.WireguardConfiguration.DisconnectOnPqcFailure*"></a>
+  <h4 id="VpnSDK_DTO_WireguardConfiguration_DisconnectOnPqcFailure" data-uid="VpnSDK.DTO.WireguardConfiguration.DisconnectOnPqcFailure">DisconnectOnPqcFailure</h4>
+  <div class="markdown level1 summary"><p>Gets or sets a value indicating whether the WireGuard connection should be torn down
+if the post-quantum key exchange fails after the connection is otherwise established.
+Defaults to <code>false</code> (the failure is surfaced via <a class="xref" href="VpnSDK.Interfaces.ISDK.html#VpnSDK_Interfaces_ISDK_QuantumEncryptionStatusChanged">QuantumEncryptionStatusChanged</a>
+only, and the connection is left up).
+<p>
+Regardless of this setting, a cancellation during the key exchange, or a key exchange that left the adapter
+without a peer, always tears the tunnel down. If the tunnel cannot be torn down after a few attempts, the connect
+completes as Connected with <a class="xref" href="VpnSDK.Interfaces.IConnectionInfo.html#VpnSDK_Interfaces_IConnectionInfo_QuantumEncryptionStatus">QuantumEncryptionStatus</a> set to
+<a class="xref" href="VpnSDK.Enums.OperationStatus.html#VpnSDK_Enums_OperationStatus_Failed">Failed</a>, with external traffic, including traffic through the tunnel,
+still blocked until disconnect (after a cancellation, the cancellation is still thrown). The same applies when
+the traffic block can&apos;t be lifted after the key exchange and the tunnel can&apos;t be torn down.
+</p></p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool DisconnectOnPqcFailure { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
+  <a id="VpnSDK_DTO_WireguardConfiguration_PeerApiUrl_" data-uid="VpnSDK.DTO.WireguardConfiguration.PeerApiUrl*"></a>
+  <h4 id="VpnSDK_DTO_WireguardConfiguration_PeerApiUrl" data-uid="VpnSDK.DTO.WireguardConfiguration.PeerApiUrl">PeerApiUrl</h4>
+  <div class="markdown level1 summary"><p>Gets or sets the base URL for the WireGuard post-quantum cryptography (PQC) key-exchange
+service. Defaults to the shared PQC peer-key endpoint; consumers should not normally need
+to change this.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string PeerApiUrl { get; set; }</code></pre>
   </div>
   <h5 class="propertyValue">Property Value</h5>
   <table class="table table-bordered table-striped table-condensed">

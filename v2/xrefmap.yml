@@ -487,6 +487,19 @@ references:
   isSpec: "True"
   fullName: VpnSDK.ConnectionException.ConnectionException
   nameWithType: ConnectionException.ConnectionException
+- uid: VpnSDK.ConnectionException.QuantumEncryptionError
+  name: QuantumEncryptionError
+  href: api/VpnSDK.ConnectionException.html#VpnSDK_ConnectionException_QuantumEncryptionError
+  commentId: P:VpnSDK.ConnectionException.QuantumEncryptionError
+  fullName: VpnSDK.ConnectionException.QuantumEncryptionError
+  nameWithType: ConnectionException.QuantumEncryptionError
+- uid: VpnSDK.ConnectionException.QuantumEncryptionError*
+  name: QuantumEncryptionError
+  href: api/VpnSDK.ConnectionException.html#VpnSDK_ConnectionException_QuantumEncryptionError_
+  commentId: Overload:VpnSDK.ConnectionException.QuantumEncryptionError
+  isSpec: "True"
+  fullName: VpnSDK.ConnectionException.QuantumEncryptionError
+  nameWithType: ConnectionException.QuantumEncryptionError
 - uid: VpnSDK.ConnectionException.Type
   name: Type
   href: api/VpnSDK.ConnectionException.html#VpnSDK_ConnectionException_Type
@@ -660,6 +673,44 @@ references:
   isSpec: "True"
   fullName: VpnSDK.DataTransferEventArgs.UploadedBytes
   nameWithType: DataTransferEventArgs.UploadedBytes
+- uid: VpnSDK.DcoNotSupportedException
+  name: DcoNotSupportedException
+  href: api/VpnSDK.DcoNotSupportedException.html
+  commentId: T:VpnSDK.DcoNotSupportedException
+  fullName: VpnSDK.DcoNotSupportedException
+  nameWithType: DcoNotSupportedException
+- uid: VpnSDK.DcoNotSupportedException.#ctor(System.String)
+  name: DcoNotSupportedException(String)
+  href: api/VpnSDK.DcoNotSupportedException.html#VpnSDK_DcoNotSupportedException__ctor_System_String_
+  commentId: M:VpnSDK.DcoNotSupportedException.#ctor(System.String)
+  fullName: VpnSDK.DcoNotSupportedException.DcoNotSupportedException(System.String)
+  nameWithType: DcoNotSupportedException.DcoNotSupportedException(String)
+- uid: VpnSDK.DcoNotSupportedException.#ctor(System.String,Exception)
+  name: DcoNotSupportedException(String, Exception)
+  href: api/VpnSDK.DcoNotSupportedException.html#VpnSDK_DcoNotSupportedException__ctor_System_String_Exception_
+  commentId: M:VpnSDK.DcoNotSupportedException.#ctor(System.String,Exception)
+  fullName: VpnSDK.DcoNotSupportedException.DcoNotSupportedException(System.String, Exception)
+  nameWithType: DcoNotSupportedException.DcoNotSupportedException(String, Exception)
+- uid: VpnSDK.DcoNotSupportedException.#ctor*
+  name: DcoNotSupportedException
+  href: api/VpnSDK.DcoNotSupportedException.html#VpnSDK_DcoNotSupportedException__ctor_
+  commentId: Overload:VpnSDK.DcoNotSupportedException.#ctor
+  isSpec: "True"
+  fullName: VpnSDK.DcoNotSupportedException.DcoNotSupportedException
+  nameWithType: DcoNotSupportedException.DcoNotSupportedException
+- uid: VpnSDK.DcoNotSupportedException.Type
+  name: Type
+  href: api/VpnSDK.DcoNotSupportedException.html#VpnSDK_DcoNotSupportedException_Type
+  commentId: P:VpnSDK.DcoNotSupportedException.Type
+  fullName: VpnSDK.DcoNotSupportedException.Type
+  nameWithType: DcoNotSupportedException.Type
+- uid: VpnSDK.DcoNotSupportedException.Type*
+  name: Type
+  href: api/VpnSDK.DcoNotSupportedException.html#VpnSDK_DcoNotSupportedException_Type_
+  commentId: Overload:VpnSDK.DcoNotSupportedException.Type
+  isSpec: "True"
+  fullName: VpnSDK.DcoNotSupportedException.Type
+  nameWithType: DcoNotSupportedException.Type
 - uid: VpnSDK.DnsConfigurationException
   name: DnsConfigurationException
   href: api/VpnSDK.DnsConfigurationException.html
@@ -1134,6 +1185,58 @@ references:
   isSpec: "True"
   fullName: VpnSDK.DTO.OpenVpnConfiguration.ConfigurationFileOptions
   nameWithType: OpenVpnConfiguration.ConfigurationFileOptions
+- uid: VpnSDK.DTO.OpenVpnConfiguration.DcoDeviceDescription
+  name: DcoDeviceDescription
+  href: api/VpnSDK.DTO.OpenVpnConfiguration.html#VpnSDK_DTO_OpenVpnConfiguration_DcoDeviceDescription
+  commentId: P:VpnSDK.DTO.OpenVpnConfiguration.DcoDeviceDescription
+  fullName: VpnSDK.DTO.OpenVpnConfiguration.DcoDeviceDescription
+  nameWithType: OpenVpnConfiguration.DcoDeviceDescription
+- uid: VpnSDK.DTO.OpenVpnConfiguration.DcoDeviceDescription*
+  name: DcoDeviceDescription
+  href: api/VpnSDK.DTO.OpenVpnConfiguration.html#VpnSDK_DTO_OpenVpnConfiguration_DcoDeviceDescription_
+  commentId: Overload:VpnSDK.DTO.OpenVpnConfiguration.DcoDeviceDescription
+  isSpec: "True"
+  fullName: VpnSDK.DTO.OpenVpnConfiguration.DcoDeviceDescription
+  nameWithType: OpenVpnConfiguration.DcoDeviceDescription
+- uid: VpnSDK.DTO.OpenVpnConfiguration.DcoDeviceFriendlyName
+  name: DcoDeviceFriendlyName
+  href: api/VpnSDK.DTO.OpenVpnConfiguration.html#VpnSDK_DTO_OpenVpnConfiguration_DcoDeviceFriendlyName
+  commentId: P:VpnSDK.DTO.OpenVpnConfiguration.DcoDeviceFriendlyName
+  fullName: VpnSDK.DTO.OpenVpnConfiguration.DcoDeviceFriendlyName
+  nameWithType: OpenVpnConfiguration.DcoDeviceFriendlyName
+- uid: VpnSDK.DTO.OpenVpnConfiguration.DcoDeviceFriendlyName*
+  name: DcoDeviceFriendlyName
+  href: api/VpnSDK.DTO.OpenVpnConfiguration.html#VpnSDK_DTO_OpenVpnConfiguration_DcoDeviceFriendlyName_
+  commentId: Overload:VpnSDK.DTO.OpenVpnConfiguration.DcoDeviceFriendlyName
+  isSpec: "True"
+  fullName: VpnSDK.DTO.OpenVpnConfiguration.DcoDeviceFriendlyName
+  nameWithType: OpenVpnConfiguration.DcoDeviceFriendlyName
+- uid: VpnSDK.DTO.OpenVpnConfiguration.DcoHardwareId
+  name: DcoHardwareId
+  href: api/VpnSDK.DTO.OpenVpnConfiguration.html#VpnSDK_DTO_OpenVpnConfiguration_DcoHardwareId
+  commentId: P:VpnSDK.DTO.OpenVpnConfiguration.DcoHardwareId
+  fullName: VpnSDK.DTO.OpenVpnConfiguration.DcoHardwareId
+  nameWithType: OpenVpnConfiguration.DcoHardwareId
+- uid: VpnSDK.DTO.OpenVpnConfiguration.DcoHardwareId*
+  name: DcoHardwareId
+  href: api/VpnSDK.DTO.OpenVpnConfiguration.html#VpnSDK_DTO_OpenVpnConfiguration_DcoHardwareId_
+  commentId: Overload:VpnSDK.DTO.OpenVpnConfiguration.DcoHardwareId
+  isSpec: "True"
+  fullName: VpnSDK.DTO.OpenVpnConfiguration.DcoHardwareId
+  nameWithType: OpenVpnConfiguration.DcoHardwareId
+- uid: VpnSDK.DTO.OpenVpnConfiguration.DriverAlias
+  name: DriverAlias
+  href: api/VpnSDK.DTO.OpenVpnConfiguration.html#VpnSDK_DTO_OpenVpnConfiguration_DriverAlias
+  commentId: P:VpnSDK.DTO.OpenVpnConfiguration.DriverAlias
+  fullName: VpnSDK.DTO.OpenVpnConfiguration.DriverAlias
+  nameWithType: OpenVpnConfiguration.DriverAlias
+- uid: VpnSDK.DTO.OpenVpnConfiguration.DriverAlias*
+  name: DriverAlias
+  href: api/VpnSDK.DTO.OpenVpnConfiguration.html#VpnSDK_DTO_OpenVpnConfiguration_DriverAlias_
+  commentId: Overload:VpnSDK.DTO.OpenVpnConfiguration.DriverAlias
+  isSpec: "True"
+  fullName: VpnSDK.DTO.OpenVpnConfiguration.DriverAlias
+  nameWithType: OpenVpnConfiguration.DriverAlias
 - uid: VpnSDK.DTO.OpenVpnConfiguration.LogLevel
   name: LogLevel
   href: api/VpnSDK.DTO.OpenVpnConfiguration.html#VpnSDK_DTO_OpenVpnConfiguration_LogLevel
@@ -1186,19 +1289,19 @@ references:
   isSpec: "True"
   fullName: VpnSDK.DTO.OpenVpnConfiguration.OpenVpnExecutableFileName
   nameWithType: OpenVpnConfiguration.OpenVpnExecutableFileName
-- uid: VpnSDK.DTO.OpenVpnConfiguration.PreferredTapAdapter
-  name: PreferredTapAdapter
-  href: api/VpnSDK.DTO.OpenVpnConfiguration.html#VpnSDK_DTO_OpenVpnConfiguration_PreferredTapAdapter
-  commentId: P:VpnSDK.DTO.OpenVpnConfiguration.PreferredTapAdapter
-  fullName: VpnSDK.DTO.OpenVpnConfiguration.PreferredTapAdapter
-  nameWithType: OpenVpnConfiguration.PreferredTapAdapter
-- uid: VpnSDK.DTO.OpenVpnConfiguration.PreferredTapAdapter*
-  name: PreferredTapAdapter
-  href: api/VpnSDK.DTO.OpenVpnConfiguration.html#VpnSDK_DTO_OpenVpnConfiguration_PreferredTapAdapter_
-  commentId: Overload:VpnSDK.DTO.OpenVpnConfiguration.PreferredTapAdapter
+- uid: VpnSDK.DTO.OpenVpnConfiguration.TapDeviceDescription
+  name: TapDeviceDescription
+  href: api/VpnSDK.DTO.OpenVpnConfiguration.html#VpnSDK_DTO_OpenVpnConfiguration_TapDeviceDescription
+  commentId: P:VpnSDK.DTO.OpenVpnConfiguration.TapDeviceDescription
+  fullName: VpnSDK.DTO.OpenVpnConfiguration.TapDeviceDescription
+  nameWithType: OpenVpnConfiguration.TapDeviceDescription
+- uid: VpnSDK.DTO.OpenVpnConfiguration.TapDeviceDescription*
+  name: TapDeviceDescription
+  href: api/VpnSDK.DTO.OpenVpnConfiguration.html#VpnSDK_DTO_OpenVpnConfiguration_TapDeviceDescription_
+  commentId: Overload:VpnSDK.DTO.OpenVpnConfiguration.TapDeviceDescription
   isSpec: "True"
-  fullName: VpnSDK.DTO.OpenVpnConfiguration.PreferredTapAdapter
-  nameWithType: OpenVpnConfiguration.PreferredTapAdapter
+  fullName: VpnSDK.DTO.OpenVpnConfiguration.TapDeviceDescription
+  nameWithType: OpenVpnConfiguration.TapDeviceDescription
 - uid: VpnSDK.DTO.OpenVpnConfiguration.TapDeviceFriendlyName
   name: TapDeviceFriendlyName
   href: api/VpnSDK.DTO.OpenVpnConfiguration.html#VpnSDK_DTO_OpenVpnConfiguration_TapDeviceFriendlyName
@@ -1212,6 +1315,37 @@ references:
   isSpec: "True"
   fullName: VpnSDK.DTO.OpenVpnConfiguration.TapDeviceFriendlyName
   nameWithType: OpenVpnConfiguration.TapDeviceFriendlyName
+- uid: VpnSDK.DTO.OpenVpnConfiguration.TapHardwareId
+  name: TapHardwareId
+  href: api/VpnSDK.DTO.OpenVpnConfiguration.html#VpnSDK_DTO_OpenVpnConfiguration_TapHardwareId
+  commentId: P:VpnSDK.DTO.OpenVpnConfiguration.TapHardwareId
+  fullName: VpnSDK.DTO.OpenVpnConfiguration.TapHardwareId
+  nameWithType: OpenVpnConfiguration.TapHardwareId
+- uid: VpnSDK.DTO.OpenVpnConfiguration.TapHardwareId*
+  name: TapHardwareId
+  href: api/VpnSDK.DTO.OpenVpnConfiguration.html#VpnSDK_DTO_OpenVpnConfiguration_TapHardwareId_
+  commentId: Overload:VpnSDK.DTO.OpenVpnConfiguration.TapHardwareId
+  isSpec: "True"
+  fullName: VpnSDK.DTO.OpenVpnConfiguration.TapHardwareId
+  nameWithType: OpenVpnConfiguration.TapHardwareId
+- uid: VpnSDK.DTO.QuantumEncryptionDiagnostics
+  name: QuantumEncryptionDiagnostics
+  href: api/VpnSDK.DTO.QuantumEncryptionDiagnostics.html
+  commentId: T:VpnSDK.DTO.QuantumEncryptionDiagnostics
+  fullName: VpnSDK.DTO.QuantumEncryptionDiagnostics
+  nameWithType: QuantumEncryptionDiagnostics
+- uid: VpnSDK.DTO.QuantumEncryptionDiagnostics.PqcRequestKey
+  name: PqcRequestKey
+  href: api/VpnSDK.DTO.QuantumEncryptionDiagnostics.html#VpnSDK_DTO_QuantumEncryptionDiagnostics_PqcRequestKey
+  commentId: F:VpnSDK.DTO.QuantumEncryptionDiagnostics.PqcRequestKey
+  fullName: VpnSDK.DTO.QuantumEncryptionDiagnostics.PqcRequestKey
+  nameWithType: QuantumEncryptionDiagnostics.PqcRequestKey
+- uid: VpnSDK.DTO.QuantumEncryptionDiagnostics.ServerIdKey
+  name: ServerIdKey
+  href: api/VpnSDK.DTO.QuantumEncryptionDiagnostics.html#VpnSDK_DTO_QuantumEncryptionDiagnostics_ServerIdKey
+  commentId: F:VpnSDK.DTO.QuantumEncryptionDiagnostics.ServerIdKey
+  fullName: VpnSDK.DTO.QuantumEncryptionDiagnostics.ServerIdKey
+  nameWithType: QuantumEncryptionDiagnostics.ServerIdKey
 - uid: VpnSDK.DTO.RasConfiguration
   name: RasConfiguration
   href: api/VpnSDK.DTO.RasConfiguration.html
@@ -1289,6 +1423,32 @@ references:
   isSpec: "True"
   fullName: VpnSDK.DTO.WireguardConfiguration.ConnectionName
   nameWithType: WireguardConfiguration.ConnectionName
+- uid: VpnSDK.DTO.WireguardConfiguration.DisconnectOnPqcFailure
+  name: DisconnectOnPqcFailure
+  href: api/VpnSDK.DTO.WireguardConfiguration.html#VpnSDK_DTO_WireguardConfiguration_DisconnectOnPqcFailure
+  commentId: P:VpnSDK.DTO.WireguardConfiguration.DisconnectOnPqcFailure
+  fullName: VpnSDK.DTO.WireguardConfiguration.DisconnectOnPqcFailure
+  nameWithType: WireguardConfiguration.DisconnectOnPqcFailure
+- uid: VpnSDK.DTO.WireguardConfiguration.DisconnectOnPqcFailure*
+  name: DisconnectOnPqcFailure
+  href: api/VpnSDK.DTO.WireguardConfiguration.html#VpnSDK_DTO_WireguardConfiguration_DisconnectOnPqcFailure_
+  commentId: Overload:VpnSDK.DTO.WireguardConfiguration.DisconnectOnPqcFailure
+  isSpec: "True"
+  fullName: VpnSDK.DTO.WireguardConfiguration.DisconnectOnPqcFailure
+  nameWithType: WireguardConfiguration.DisconnectOnPqcFailure
+- uid: VpnSDK.DTO.WireguardConfiguration.PeerApiUrl
+  name: PeerApiUrl
+  href: api/VpnSDK.DTO.WireguardConfiguration.html#VpnSDK_DTO_WireguardConfiguration_PeerApiUrl
+  commentId: P:VpnSDK.DTO.WireguardConfiguration.PeerApiUrl
+  fullName: VpnSDK.DTO.WireguardConfiguration.PeerApiUrl
+  nameWithType: WireguardConfiguration.PeerApiUrl
+- uid: VpnSDK.DTO.WireguardConfiguration.PeerApiUrl*
+  name: PeerApiUrl
+  href: api/VpnSDK.DTO.WireguardConfiguration.html#VpnSDK_DTO_WireguardConfiguration_PeerApiUrl_
+  commentId: Overload:VpnSDK.DTO.WireguardConfiguration.PeerApiUrl
+  isSpec: "True"
+  fullName: VpnSDK.DTO.WireguardConfiguration.PeerApiUrl
+  nameWithType: WireguardConfiguration.PeerApiUrl
 - uid: VpnSDK.DTO.WireguardConfiguration.TunDeviceDescription
   name: TunDeviceDescription
   href: api/VpnSDK.DTO.WireguardConfiguration.html#VpnSDK_DTO_WireguardConfiguration_TunDeviceDescription
@@ -1558,6 +1718,18 @@ references:
   commentId: F:VpnSDK.Enums.Driver.OpenVPN
   fullName: VpnSDK.Enums.Driver.OpenVPN
   nameWithType: Driver.OpenVPN
+- uid: VpnSDK.Enums.Driver.OpenVPNDco
+  name: OpenVPNDco
+  href: api/VpnSDK.Enums.Driver.html#VpnSDK_Enums_Driver_OpenVPNDco
+  commentId: F:VpnSDK.Enums.Driver.OpenVPNDco
+  fullName: VpnSDK.Enums.Driver.OpenVPNDco
+  nameWithType: Driver.OpenVPNDco
+- uid: VpnSDK.Enums.Driver.OpenVPNTap
+  name: OpenVPNTap
+  href: api/VpnSDK.Enums.Driver.html#VpnSDK_Enums_Driver_OpenVPNTap
+  commentId: F:VpnSDK.Enums.Driver.OpenVPNTap
+  fullName: VpnSDK.Enums.Driver.OpenVPNTap
+  nameWithType: Driver.OpenVPNTap
 - uid: VpnSDK.Enums.DriverInstallResult
   name: DriverInstallResult
   href: api/VpnSDK.Enums.DriverInstallResult.html
@@ -1684,6 +1856,12 @@ references:
   commentId: F:VpnSDK.Enums.ErrorType.CoreNotElevated
   fullName: VpnSDK.Enums.ErrorType.CoreNotElevated
   nameWithType: ErrorType.CoreNotElevated
+- uid: VpnSDK.Enums.ErrorType.DcoDriverError
+  name: DcoDriverError
+  href: api/VpnSDK.Enums.ErrorType.html#VpnSDK_Enums_ErrorType_DcoDriverError
+  commentId: F:VpnSDK.Enums.ErrorType.DcoDriverError
+  fullName: VpnSDK.Enums.ErrorType.DcoDriverError
+  nameWithType: ErrorType.DcoDriverError
 - uid: VpnSDK.Enums.ErrorType.DnsConfigurationError
   name: DnsConfigurationError
   href: api/VpnSDK.Enums.ErrorType.html#VpnSDK_Enums_ErrorType_DnsConfigurationError
@@ -1726,6 +1904,12 @@ references:
   commentId: F:VpnSDK.Enums.ErrorType.None
   fullName: VpnSDK.Enums.ErrorType.None
   nameWithType: ErrorType.None
+- uid: VpnSDK.Enums.ErrorType.PqcKeyExchangeError
+  name: PqcKeyExchangeError
+  href: api/VpnSDK.Enums.ErrorType.html#VpnSDK_Enums_ErrorType_PqcKeyExchangeError
+  commentId: F:VpnSDK.Enums.ErrorType.PqcKeyExchangeError
+  fullName: VpnSDK.Enums.ErrorType.PqcKeyExchangeError
+  nameWithType: ErrorType.PqcKeyExchangeError
 - uid: VpnSDK.Enums.ErrorType.ReconnectOnPowerEventException
   name: ReconnectOnPowerEventException
   href: api/VpnSDK.Enums.ErrorType.html#VpnSDK_Enums_ErrorType_ReconnectOnPowerEventException
@@ -1900,6 +2084,36 @@ references:
   commentId: F:VpnSDK.Enums.OpenVpnCipherType.AES_256_CBC
   fullName: VpnSDK.Enums.OpenVpnCipherType.AES_256_CBC
   nameWithType: OpenVpnCipherType.AES_256_CBC
+- uid: VpnSDK.Enums.OpenVpnCipherType.AES_256_GCM
+  name: AES_256_GCM
+  href: api/VpnSDK.Enums.OpenVpnCipherType.html#VpnSDK_Enums_OpenVpnCipherType_AES_256_GCM
+  commentId: F:VpnSDK.Enums.OpenVpnCipherType.AES_256_GCM
+  fullName: VpnSDK.Enums.OpenVpnCipherType.AES_256_GCM
+  nameWithType: OpenVpnCipherType.AES_256_GCM
+- uid: VpnSDK.Enums.OpenVpnConnectionMode
+  name: OpenVpnConnectionMode
+  href: api/VpnSDK.Enums.OpenVpnConnectionMode.html
+  commentId: T:VpnSDK.Enums.OpenVpnConnectionMode
+  fullName: VpnSDK.Enums.OpenVpnConnectionMode
+  nameWithType: OpenVpnConnectionMode
+- uid: VpnSDK.Enums.OpenVpnConnectionMode.Dco
+  name: Dco
+  href: api/VpnSDK.Enums.OpenVpnConnectionMode.html#VpnSDK_Enums_OpenVpnConnectionMode_Dco
+  commentId: F:VpnSDK.Enums.OpenVpnConnectionMode.Dco
+  fullName: VpnSDK.Enums.OpenVpnConnectionMode.Dco
+  nameWithType: OpenVpnConnectionMode.Dco
+- uid: VpnSDK.Enums.OpenVpnConnectionMode.Scramble
+  name: Scramble
+  href: api/VpnSDK.Enums.OpenVpnConnectionMode.html#VpnSDK_Enums_OpenVpnConnectionMode_Scramble
+  commentId: F:VpnSDK.Enums.OpenVpnConnectionMode.Scramble
+  fullName: VpnSDK.Enums.OpenVpnConnectionMode.Scramble
+  nameWithType: OpenVpnConnectionMode.Scramble
+- uid: VpnSDK.Enums.OpenVpnConnectionMode.Standard
+  name: Standard
+  href: api/VpnSDK.Enums.OpenVpnConnectionMode.html#VpnSDK_Enums_OpenVpnConnectionMode_Standard
+  commentId: F:VpnSDK.Enums.OpenVpnConnectionMode.Standard
+  fullName: VpnSDK.Enums.OpenVpnConnectionMode.Standard
+  nameWithType: OpenVpnConnectionMode.Standard
 - uid: VpnSDK.Enums.OpenVpnLogLevel
   name: OpenVpnLogLevel
   href: api/VpnSDK.Enums.OpenVpnLogLevel.html
@@ -2440,6 +2654,32 @@ references:
   isSpec: "True"
   fullName: VpnSDK.Interfaces.IConnectionInfo.Protocol
   nameWithType: IConnectionInfo.Protocol
+- uid: VpnSDK.Interfaces.IConnectionInfo.QuantumEncryptionError
+  name: QuantumEncryptionError
+  href: api/VpnSDK.Interfaces.IConnectionInfo.html#VpnSDK_Interfaces_IConnectionInfo_QuantumEncryptionError
+  commentId: P:VpnSDK.Interfaces.IConnectionInfo.QuantumEncryptionError
+  fullName: VpnSDK.Interfaces.IConnectionInfo.QuantumEncryptionError
+  nameWithType: IConnectionInfo.QuantumEncryptionError
+- uid: VpnSDK.Interfaces.IConnectionInfo.QuantumEncryptionError*
+  name: QuantumEncryptionError
+  href: api/VpnSDK.Interfaces.IConnectionInfo.html#VpnSDK_Interfaces_IConnectionInfo_QuantumEncryptionError_
+  commentId: Overload:VpnSDK.Interfaces.IConnectionInfo.QuantumEncryptionError
+  isSpec: "True"
+  fullName: VpnSDK.Interfaces.IConnectionInfo.QuantumEncryptionError
+  nameWithType: IConnectionInfo.QuantumEncryptionError
+- uid: VpnSDK.Interfaces.IConnectionInfo.QuantumEncryptionStatus
+  name: QuantumEncryptionStatus
+  href: api/VpnSDK.Interfaces.IConnectionInfo.html#VpnSDK_Interfaces_IConnectionInfo_QuantumEncryptionStatus
+  commentId: P:VpnSDK.Interfaces.IConnectionInfo.QuantumEncryptionStatus
+  fullName: VpnSDK.Interfaces.IConnectionInfo.QuantumEncryptionStatus
+  nameWithType: IConnectionInfo.QuantumEncryptionStatus
+- uid: VpnSDK.Interfaces.IConnectionInfo.QuantumEncryptionStatus*
+  name: QuantumEncryptionStatus
+  href: api/VpnSDK.Interfaces.IConnectionInfo.html#VpnSDK_Interfaces_IConnectionInfo_QuantumEncryptionStatus_
+  commentId: Overload:VpnSDK.Interfaces.IConnectionInfo.QuantumEncryptionStatus
+  isSpec: "True"
+  fullName: VpnSDK.Interfaces.IConnectionInfo.QuantumEncryptionStatus
+  nameWithType: IConnectionInfo.QuantumEncryptionStatus
 - uid: VpnSDK.Interfaces.IConnectionInfo.ServerIp
   name: ServerIp
   href: api/VpnSDK.Interfaces.IConnectionInfo.html#VpnSDK_Interfaces_IConnectionInfo_ServerIp
@@ -2614,6 +2854,19 @@ references:
   isSpec: "True"
   fullName: VpnSDK.Interfaces.IOpenVpnConnectionConfiguration.Cipher
   nameWithType: IOpenVpnConnectionConfiguration.Cipher
+- uid: VpnSDK.Interfaces.IOpenVpnConnectionConfiguration.Mode
+  name: Mode
+  href: api/VpnSDK.Interfaces.IOpenVpnConnectionConfiguration.html#VpnSDK_Interfaces_IOpenVpnConnectionConfiguration_Mode
+  commentId: P:VpnSDK.Interfaces.IOpenVpnConnectionConfiguration.Mode
+  fullName: VpnSDK.Interfaces.IOpenVpnConnectionConfiguration.Mode
+  nameWithType: IOpenVpnConnectionConfiguration.Mode
+- uid: VpnSDK.Interfaces.IOpenVpnConnectionConfiguration.Mode*
+  name: Mode
+  href: api/VpnSDK.Interfaces.IOpenVpnConnectionConfiguration.html#VpnSDK_Interfaces_IOpenVpnConnectionConfiguration_Mode_
+  commentId: Overload:VpnSDK.Interfaces.IOpenVpnConnectionConfiguration.Mode
+  isSpec: "True"
+  fullName: VpnSDK.Interfaces.IOpenVpnConnectionConfiguration.Mode
+  nameWithType: IOpenVpnConnectionConfiguration.Mode
 - uid: VpnSDK.Interfaces.IOpenVpnConnectionConfiguration.Port
   name: Port
   href: api/VpnSDK.Interfaces.IOpenVpnConnectionConfiguration.html#VpnSDK_Interfaces_IOpenVpnConnectionConfiguration_Port
@@ -2865,6 +3118,25 @@ references:
   commentId: E:VpnSDK.Interfaces.ISDK.DataTransferUpdate
   fullName: VpnSDK.Interfaces.ISDK.DataTransferUpdate
   nameWithType: ISDK.DataTransferUpdate
+- uid: VpnSDK.Interfaces.ISDK.DcoDeviceInstallationStatusChanged
+  name: DcoDeviceInstallationStatusChanged
+  href: api/VpnSDK.Interfaces.ISDK.html#VpnSDK_Interfaces_ISDK_DcoDeviceInstallationStatusChanged
+  commentId: E:VpnSDK.Interfaces.ISDK.DcoDeviceInstallationStatusChanged
+  fullName: VpnSDK.Interfaces.ISDK.DcoDeviceInstallationStatusChanged
+  nameWithType: ISDK.DcoDeviceInstallationStatusChanged
+- uid: VpnSDK.Interfaces.ISDK.DcoDriverDescription
+  name: DcoDriverDescription
+  href: api/VpnSDK.Interfaces.ISDK.html#VpnSDK_Interfaces_ISDK_DcoDriverDescription
+  commentId: P:VpnSDK.Interfaces.ISDK.DcoDriverDescription
+  fullName: VpnSDK.Interfaces.ISDK.DcoDriverDescription
+  nameWithType: ISDK.DcoDriverDescription
+- uid: VpnSDK.Interfaces.ISDK.DcoDriverDescription*
+  name: DcoDriverDescription
+  href: api/VpnSDK.Interfaces.ISDK.html#VpnSDK_Interfaces_ISDK_DcoDriverDescription_
+  commentId: Overload:VpnSDK.Interfaces.ISDK.DcoDriverDescription
+  isSpec: "True"
+  fullName: VpnSDK.Interfaces.ISDK.DcoDriverDescription
+  nameWithType: ISDK.DcoDriverDescription
 - uid: VpnSDK.Interfaces.ISDK.DedicatedIpServerLocations
   name: DedicatedIpServerLocations
   href: api/VpnSDK.Interfaces.ISDK.html#VpnSDK_Interfaces_ISDK_DedicatedIpServerLocations
@@ -3039,6 +3311,19 @@ references:
   isSpec: "True"
   fullName: VpnSDK.Interfaces.ISDK.GetUserEntitlementsAsync
   nameWithType: ISDK.GetUserEntitlementsAsync
+- uid: VpnSDK.Interfaces.ISDK.InstallDcoDriver
+  name: InstallDcoDriver()
+  href: api/VpnSDK.Interfaces.ISDK.html#VpnSDK_Interfaces_ISDK_InstallDcoDriver
+  commentId: M:VpnSDK.Interfaces.ISDK.InstallDcoDriver
+  fullName: VpnSDK.Interfaces.ISDK.InstallDcoDriver()
+  nameWithType: ISDK.InstallDcoDriver()
+- uid: VpnSDK.Interfaces.ISDK.InstallDcoDriver*
+  name: InstallDcoDriver
+  href: api/VpnSDK.Interfaces.ISDK.html#VpnSDK_Interfaces_ISDK_InstallDcoDriver_
+  commentId: Overload:VpnSDK.Interfaces.ISDK.InstallDcoDriver
+  isSpec: "True"
+  fullName: VpnSDK.Interfaces.ISDK.InstallDcoDriver
+  nameWithType: ISDK.InstallDcoDriver
 - uid: VpnSDK.Interfaces.ISDK.InstallTapDriver
   name: InstallTapDriver()
   href: api/VpnSDK.Interfaces.ISDK.html#VpnSDK_Interfaces_ISDK_InstallTapDriver
@@ -3226,6 +3511,38 @@ references:
   isSpec: "True"
   fullName: VpnSDK.Interfaces.ISDK.Logout
   nameWithType: ISDK.Logout
+- uid: VpnSDK.Interfaces.ISDK.OpenVpnDcoDriverInstalled
+  name: OpenVpnDcoDriverInstalled
+  href: api/VpnSDK.Interfaces.ISDK.html#VpnSDK_Interfaces_ISDK_OpenVpnDcoDriverInstalled
+  commentId: P:VpnSDK.Interfaces.ISDK.OpenVpnDcoDriverInstalled
+  fullName: VpnSDK.Interfaces.ISDK.OpenVpnDcoDriverInstalled
+  nameWithType: ISDK.OpenVpnDcoDriverInstalled
+- uid: VpnSDK.Interfaces.ISDK.OpenVpnDcoDriverInstalled*
+  name: OpenVpnDcoDriverInstalled
+  href: api/VpnSDK.Interfaces.ISDK.html#VpnSDK_Interfaces_ISDK_OpenVpnDcoDriverInstalled_
+  commentId: Overload:VpnSDK.Interfaces.ISDK.OpenVpnDcoDriverInstalled
+  isSpec: "True"
+  fullName: VpnSDK.Interfaces.ISDK.OpenVpnDcoDriverInstalled
+  nameWithType: ISDK.OpenVpnDcoDriverInstalled
+- uid: VpnSDK.Interfaces.ISDK.OpenVpnTapDriverInstalled
+  name: OpenVpnTapDriverInstalled
+  href: api/VpnSDK.Interfaces.ISDK.html#VpnSDK_Interfaces_ISDK_OpenVpnTapDriverInstalled
+  commentId: P:VpnSDK.Interfaces.ISDK.OpenVpnTapDriverInstalled
+  fullName: VpnSDK.Interfaces.ISDK.OpenVpnTapDriverInstalled
+  nameWithType: ISDK.OpenVpnTapDriverInstalled
+- uid: VpnSDK.Interfaces.ISDK.OpenVpnTapDriverInstalled*
+  name: OpenVpnTapDriverInstalled
+  href: api/VpnSDK.Interfaces.ISDK.html#VpnSDK_Interfaces_ISDK_OpenVpnTapDriverInstalled_
+  commentId: Overload:VpnSDK.Interfaces.ISDK.OpenVpnTapDriverInstalled
+  isSpec: "True"
+  fullName: VpnSDK.Interfaces.ISDK.OpenVpnTapDriverInstalled
+  nameWithType: ISDK.OpenVpnTapDriverInstalled
+- uid: VpnSDK.Interfaces.ISDK.QuantumEncryptionStatusChanged
+  name: QuantumEncryptionStatusChanged
+  href: api/VpnSDK.Interfaces.ISDK.html#VpnSDK_Interfaces_ISDK_QuantumEncryptionStatusChanged
+  commentId: E:VpnSDK.Interfaces.ISDK.QuantumEncryptionStatusChanged
+  fullName: VpnSDK.Interfaces.ISDK.QuantumEncryptionStatusChanged
+  nameWithType: ISDK.QuantumEncryptionStatusChanged
 - uid: VpnSDK.Interfaces.ISDK.RefreshDedicatedIpServerLocations
   name: RefreshDedicatedIpServerLocations()
   href: api/VpnSDK.Interfaces.ISDK.html#VpnSDK_Interfaces_ISDK_RefreshDedicatedIpServerLocations
@@ -3384,6 +3701,19 @@ references:
   commentId: E:VpnSDK.Interfaces.ISDK.TokensRefreshed
   fullName: VpnSDK.Interfaces.ISDK.TokensRefreshed
   nameWithType: ISDK.TokensRefreshed
+- uid: VpnSDK.Interfaces.ISDK.UninstallDcoDriver
+  name: UninstallDcoDriver()
+  href: api/VpnSDK.Interfaces.ISDK.html#VpnSDK_Interfaces_ISDK_UninstallDcoDriver
+  commentId: M:VpnSDK.Interfaces.ISDK.UninstallDcoDriver
+  fullName: VpnSDK.Interfaces.ISDK.UninstallDcoDriver()
+  nameWithType: ISDK.UninstallDcoDriver()
+- uid: VpnSDK.Interfaces.ISDK.UninstallDcoDriver*
+  name: UninstallDcoDriver
+  href: api/VpnSDK.Interfaces.ISDK.html#VpnSDK_Interfaces_ISDK_UninstallDcoDriver_
+  commentId: Overload:VpnSDK.Interfaces.ISDK.UninstallDcoDriver
+  isSpec: "True"
+  fullName: VpnSDK.Interfaces.ISDK.UninstallDcoDriver
+  nameWithType: ISDK.UninstallDcoDriver
 - uid: VpnSDK.Interfaces.ISDK.UninstallSplitTunnelDriverService(System.Boolean)
   name: UninstallSplitTunnelDriverService(Boolean)
   href: api/VpnSDK.Interfaces.ISDK.html#VpnSDK_Interfaces_ISDK_UninstallSplitTunnelDriverService_System_Boolean_
@@ -3603,6 +3933,19 @@ references:
   isSpec: "True"
   fullName: VpnSDK.Interfaces.IWireGuardConnectionConfiguration.ServiceStartTimeoutInSeconds
   nameWithType: IWireGuardConnectionConfiguration.ServiceStartTimeoutInSeconds
+- uid: VpnSDK.Interfaces.IWireGuardConnectionConfiguration.UsePQC
+  name: UsePQC
+  href: api/VpnSDK.Interfaces.IWireGuardConnectionConfiguration.html#VpnSDK_Interfaces_IWireGuardConnectionConfiguration_UsePQC
+  commentId: P:VpnSDK.Interfaces.IWireGuardConnectionConfiguration.UsePQC
+  fullName: VpnSDK.Interfaces.IWireGuardConnectionConfiguration.UsePQC
+  nameWithType: IWireGuardConnectionConfiguration.UsePQC
+- uid: VpnSDK.Interfaces.IWireGuardConnectionConfiguration.UsePQC*
+  name: UsePQC
+  href: api/VpnSDK.Interfaces.IWireGuardConnectionConfiguration.html#VpnSDK_Interfaces_IWireGuardConnectionConfiguration_UsePQC_
+  commentId: Overload:VpnSDK.Interfaces.IWireGuardConnectionConfiguration.UsePQC
+  isSpec: "True"
+  fullName: VpnSDK.Interfaces.IWireGuardConnectionConfiguration.UsePQC
+  nameWithType: IWireGuardConnectionConfiguration.UsePQC
 - uid: VpnSDK.InvalidAccountException
   name: InvalidAccountException
   href: api/VpnSDK.InvalidAccountException.html
@@ -3926,6 +4269,31 @@ references:
   isSpec: "True"
   fullName: VpnSDK.OAuthException.Type
   nameWithType: OAuthException.Type
+- uid: VpnSDK.OpenVPNAdapterException
+  name: OpenVPNAdapterException
+  href: api/VpnSDK.OpenVPNAdapterException.html
+  commentId: T:VpnSDK.OpenVPNAdapterException
+  fullName: VpnSDK.OpenVPNAdapterException
+  nameWithType: OpenVPNAdapterException
+- uid: VpnSDK.OpenVPNAdapterException.#ctor(System.String,ErrorType)
+  name: OpenVPNAdapterException(String, ErrorType)
+  href: api/VpnSDK.OpenVPNAdapterException.html#VpnSDK_OpenVPNAdapterException__ctor_System_String_ErrorType_
+  commentId: M:VpnSDK.OpenVPNAdapterException.#ctor(System.String,ErrorType)
+  fullName: VpnSDK.OpenVPNAdapterException.OpenVPNAdapterException(System.String, ErrorType)
+  nameWithType: OpenVPNAdapterException.OpenVPNAdapterException(String, ErrorType)
+- uid: VpnSDK.OpenVPNAdapterException.#ctor(System.String,ErrorType,Exception)
+  name: OpenVPNAdapterException(String, ErrorType, Exception)
+  href: api/VpnSDK.OpenVPNAdapterException.html#VpnSDK_OpenVPNAdapterException__ctor_System_String_ErrorType_Exception_
+  commentId: M:VpnSDK.OpenVPNAdapterException.#ctor(System.String,ErrorType,Exception)
+  fullName: VpnSDK.OpenVPNAdapterException.OpenVPNAdapterException(System.String, ErrorType, Exception)
+  nameWithType: OpenVPNAdapterException.OpenVPNAdapterException(String, ErrorType, Exception)
+- uid: VpnSDK.OpenVPNAdapterException.#ctor*
+  name: OpenVPNAdapterException
+  href: api/VpnSDK.OpenVPNAdapterException.html#VpnSDK_OpenVPNAdapterException__ctor_
+  commentId: Overload:VpnSDK.OpenVPNAdapterException.#ctor
+  isSpec: "True"
+  fullName: VpnSDK.OpenVPNAdapterException.OpenVPNAdapterException
+  nameWithType: OpenVPNAdapterException.OpenVPNAdapterException
 - uid: VpnSDK.OpenVpnConnectionConfigurationBuilder
   name: OpenVpnConnectionConfigurationBuilder
   href: api/VpnSDK.OpenVpnConnectionConfigurationBuilder.html
@@ -3945,6 +4313,24 @@ references:
   isSpec: "True"
   fullName: VpnSDK.OpenVpnConnectionConfigurationBuilder.Build
   nameWithType: OpenVpnConnectionConfigurationBuilder.Build
+- uid: VpnSDK.OpenVpnConnectionConfigurationBuilder.DcoPort
+  name: DcoPort
+  href: api/VpnSDK.OpenVpnConnectionConfigurationBuilder.html#VpnSDK_OpenVpnConnectionConfigurationBuilder_DcoPort
+  commentId: F:VpnSDK.OpenVpnConnectionConfigurationBuilder.DcoPort
+  fullName: VpnSDK.OpenVpnConnectionConfigurationBuilder.DcoPort
+  nameWithType: OpenVpnConnectionConfigurationBuilder.DcoPort
+- uid: VpnSDK.OpenVpnConnectionConfigurationBuilder.DefaultStandardModePort
+  name: DefaultStandardModePort
+  href: api/VpnSDK.OpenVpnConnectionConfigurationBuilder.html#VpnSDK_OpenVpnConnectionConfigurationBuilder_DefaultStandardModePort
+  commentId: F:VpnSDK.OpenVpnConnectionConfigurationBuilder.DefaultStandardModePort
+  fullName: VpnSDK.OpenVpnConnectionConfigurationBuilder.DefaultStandardModePort
+  nameWithType: OpenVpnConnectionConfigurationBuilder.DefaultStandardModePort
+- uid: VpnSDK.OpenVpnConnectionConfigurationBuilder.ScramblePort
+  name: ScramblePort
+  href: api/VpnSDK.OpenVpnConnectionConfigurationBuilder.html#VpnSDK_OpenVpnConnectionConfigurationBuilder_ScramblePort
+  commentId: F:VpnSDK.OpenVpnConnectionConfigurationBuilder.ScramblePort
+  fullName: VpnSDK.OpenVpnConnectionConfigurationBuilder.ScramblePort
+  nameWithType: OpenVpnConnectionConfigurationBuilder.ScramblePort
 - uid: VpnSDK.OpenVpnConnectionConfigurationBuilder.SetCipher(OpenVpnCipherType)
   name: SetCipher(OpenVpnCipherType)
   href: api/VpnSDK.OpenVpnConnectionConfigurationBuilder.html#VpnSDK_OpenVpnConnectionConfigurationBuilder_SetCipher_OpenVpnCipherType_
@@ -3958,6 +4344,19 @@ references:
   isSpec: "True"
   fullName: VpnSDK.OpenVpnConnectionConfigurationBuilder.SetCipher
   nameWithType: OpenVpnConnectionConfigurationBuilder.SetCipher
+- uid: VpnSDK.OpenVpnConnectionConfigurationBuilder.SetDco(System.Boolean)
+  name: SetDco(Boolean)
+  href: api/VpnSDK.OpenVpnConnectionConfigurationBuilder.html#VpnSDK_OpenVpnConnectionConfigurationBuilder_SetDco_System_Boolean_
+  commentId: M:VpnSDK.OpenVpnConnectionConfigurationBuilder.SetDco(System.Boolean)
+  fullName: VpnSDK.OpenVpnConnectionConfigurationBuilder.SetDco(System.Boolean)
+  nameWithType: OpenVpnConnectionConfigurationBuilder.SetDco(Boolean)
+- uid: VpnSDK.OpenVpnConnectionConfigurationBuilder.SetDco*
+  name: SetDco
+  href: api/VpnSDK.OpenVpnConnectionConfigurationBuilder.html#VpnSDK_OpenVpnConnectionConfigurationBuilder_SetDco_
+  commentId: Overload:VpnSDK.OpenVpnConnectionConfigurationBuilder.SetDco
+  isSpec: "True"
+  fullName: VpnSDK.OpenVpnConnectionConfigurationBuilder.SetDco
+  nameWithType: OpenVpnConnectionConfigurationBuilder.SetDco
 - uid: VpnSDK.OpenVpnConnectionConfigurationBuilder.SetDoubleHopSettings(System.Boolean,ILocation,ILocation)
   name: SetDoubleHopSettings(Boolean, ILocation, ILocation)
   href: api/VpnSDK.OpenVpnConnectionConfigurationBuilder.html#VpnSDK_OpenVpnConnectionConfigurationBuilder_SetDoubleHopSettings_System_Boolean_ILocation_ILocation_
@@ -4010,6 +4409,51 @@ references:
   isSpec: "True"
   fullName: VpnSDK.OpenVpnConnectionConfigurationBuilder.SetScramble
   nameWithType: OpenVpnConnectionConfigurationBuilder.SetScramble
+- uid: VpnSDK.OpenVpnConnectionConfigurationBuilder.Validate
+  name: Validate()
+  href: api/VpnSDK.OpenVpnConnectionConfigurationBuilder.html#VpnSDK_OpenVpnConnectionConfigurationBuilder_Validate
+  commentId: M:VpnSDK.OpenVpnConnectionConfigurationBuilder.Validate
+  fullName: VpnSDK.OpenVpnConnectionConfigurationBuilder.Validate()
+  nameWithType: OpenVpnConnectionConfigurationBuilder.Validate()
+- uid: VpnSDK.OpenVpnConnectionConfigurationBuilder.Validate*
+  name: Validate
+  href: api/VpnSDK.OpenVpnConnectionConfigurationBuilder.html#VpnSDK_OpenVpnConnectionConfigurationBuilder_Validate_
+  commentId: Overload:VpnSDK.OpenVpnConnectionConfigurationBuilder.Validate
+  isSpec: "True"
+  fullName: VpnSDK.OpenVpnConnectionConfigurationBuilder.Validate
+  nameWithType: OpenVpnConnectionConfigurationBuilder.Validate
+- uid: VpnSDK.QuantumEncryptionKeyExchangeException
+  name: QuantumEncryptionKeyExchangeException
+  href: api/VpnSDK.QuantumEncryptionKeyExchangeException.html
+  commentId: T:VpnSDK.QuantumEncryptionKeyExchangeException
+  fullName: VpnSDK.QuantumEncryptionKeyExchangeException
+  nameWithType: QuantumEncryptionKeyExchangeException
+- uid: VpnSDK.QuantumEncryptionKeyExchangeException.#ctor(System.String,Exception)
+  name: QuantumEncryptionKeyExchangeException(String, Exception)
+  href: api/VpnSDK.QuantumEncryptionKeyExchangeException.html#VpnSDK_QuantumEncryptionKeyExchangeException__ctor_System_String_Exception_
+  commentId: M:VpnSDK.QuantumEncryptionKeyExchangeException.#ctor(System.String,Exception)
+  fullName: VpnSDK.QuantumEncryptionKeyExchangeException.QuantumEncryptionKeyExchangeException(System.String, Exception)
+  nameWithType: QuantumEncryptionKeyExchangeException.QuantumEncryptionKeyExchangeException(String, Exception)
+- uid: VpnSDK.QuantumEncryptionKeyExchangeException.#ctor*
+  name: QuantumEncryptionKeyExchangeException
+  href: api/VpnSDK.QuantumEncryptionKeyExchangeException.html#VpnSDK_QuantumEncryptionKeyExchangeException__ctor_
+  commentId: Overload:VpnSDK.QuantumEncryptionKeyExchangeException.#ctor
+  isSpec: "True"
+  fullName: VpnSDK.QuantumEncryptionKeyExchangeException.QuantumEncryptionKeyExchangeException
+  nameWithType: QuantumEncryptionKeyExchangeException.QuantumEncryptionKeyExchangeException
+- uid: VpnSDK.QuantumEncryptionKeyExchangeException.Type
+  name: Type
+  href: api/VpnSDK.QuantumEncryptionKeyExchangeException.html#VpnSDK_QuantumEncryptionKeyExchangeException_Type
+  commentId: P:VpnSDK.QuantumEncryptionKeyExchangeException.Type
+  fullName: VpnSDK.QuantumEncryptionKeyExchangeException.Type
+  nameWithType: QuantumEncryptionKeyExchangeException.Type
+- uid: VpnSDK.QuantumEncryptionKeyExchangeException.Type*
+  name: Type
+  href: api/VpnSDK.QuantumEncryptionKeyExchangeException.html#VpnSDK_QuantumEncryptionKeyExchangeException_Type_
+  commentId: Overload:VpnSDK.QuantumEncryptionKeyExchangeException.Type
+  isSpec: "True"
+  fullName: VpnSDK.QuantumEncryptionKeyExchangeException.Type
+  nameWithType: QuantumEncryptionKeyExchangeException.Type
 - uid: VpnSDK.RasConnectionConfigurationBuilder
   name: RasConnectionConfigurationBuilder
   href: api/VpnSDK.RasConnectionConfigurationBuilder.html
@@ -4192,6 +4636,23 @@ references:
   fullName.vb: VpnSDK.SDKBuilder(Of T).SetAutomaticRefreshTokenHandling
   nameWithType: SDKBuilder<T>.SetAutomaticRefreshTokenHandling
   nameWithType.vb: SDKBuilder(Of T).SetAutomaticRefreshTokenHandling
+- uid: VpnSDK.SDKBuilder`1.SetAutoReconnectOnUnexpectedDisconnect(System.Boolean)
+  name: SetAutoReconnectOnUnexpectedDisconnect(Boolean)
+  href: api/VpnSDK.SDKBuilder-1.html#VpnSDK_SDKBuilder_1_SetAutoReconnectOnUnexpectedDisconnect_System_Boolean_
+  commentId: M:VpnSDK.SDKBuilder`1.SetAutoReconnectOnUnexpectedDisconnect(System.Boolean)
+  fullName: VpnSDK.SDKBuilder<T>.SetAutoReconnectOnUnexpectedDisconnect(System.Boolean)
+  fullName.vb: VpnSDK.SDKBuilder(Of T).SetAutoReconnectOnUnexpectedDisconnect(System.Boolean)
+  nameWithType: SDKBuilder<T>.SetAutoReconnectOnUnexpectedDisconnect(Boolean)
+  nameWithType.vb: SDKBuilder(Of T).SetAutoReconnectOnUnexpectedDisconnect(Boolean)
+- uid: VpnSDK.SDKBuilder`1.SetAutoReconnectOnUnexpectedDisconnect*
+  name: SetAutoReconnectOnUnexpectedDisconnect
+  href: api/VpnSDK.SDKBuilder-1.html#VpnSDK_SDKBuilder_1_SetAutoReconnectOnUnexpectedDisconnect_
+  commentId: Overload:VpnSDK.SDKBuilder`1.SetAutoReconnectOnUnexpectedDisconnect
+  isSpec: "True"
+  fullName: VpnSDK.SDKBuilder<T>.SetAutoReconnectOnUnexpectedDisconnect
+  fullName.vb: VpnSDK.SDKBuilder(Of T).SetAutoReconnectOnUnexpectedDisconnect
+  nameWithType: SDKBuilder<T>.SetAutoReconnectOnUnexpectedDisconnect
+  nameWithType.vb: SDKBuilder(Of T).SetAutoReconnectOnUnexpectedDisconnect
 - uid: VpnSDK.SDKBuilder`1.SetBrandingKey(System.String)
   name: SetBrandingKey(String)
   href: api/VpnSDK.SDKBuilder-1.html#VpnSDK_SDKBuilder_1_SetBrandingKey_System_String_
@@ -4463,18 +4924,18 @@ references:
   commentId: T:VpnSDK.TapAdapterException
   fullName: VpnSDK.TapAdapterException
   nameWithType: TapAdapterException
-- uid: VpnSDK.TapAdapterException.#ctor(System.String)
-  name: TapAdapterException(String)
-  href: api/VpnSDK.TapAdapterException.html#VpnSDK_TapAdapterException__ctor_System_String_
-  commentId: M:VpnSDK.TapAdapterException.#ctor(System.String)
-  fullName: VpnSDK.TapAdapterException.TapAdapterException(System.String)
-  nameWithType: TapAdapterException.TapAdapterException(String)
-- uid: VpnSDK.TapAdapterException.#ctor(System.String,Exception)
-  name: TapAdapterException(String, Exception)
-  href: api/VpnSDK.TapAdapterException.html#VpnSDK_TapAdapterException__ctor_System_String_Exception_
-  commentId: M:VpnSDK.TapAdapterException.#ctor(System.String,Exception)
-  fullName: VpnSDK.TapAdapterException.TapAdapterException(System.String, Exception)
-  nameWithType: TapAdapterException.TapAdapterException(String, Exception)
+- uid: VpnSDK.TapAdapterException.#ctor(System.String,ErrorType)
+  name: TapAdapterException(String, ErrorType)
+  href: api/VpnSDK.TapAdapterException.html#VpnSDK_TapAdapterException__ctor_System_String_ErrorType_
+  commentId: M:VpnSDK.TapAdapterException.#ctor(System.String,ErrorType)
+  fullName: VpnSDK.TapAdapterException.TapAdapterException(System.String, ErrorType)
+  nameWithType: TapAdapterException.TapAdapterException(String, ErrorType)
+- uid: VpnSDK.TapAdapterException.#ctor(System.String,Exception,ErrorType)
+  name: TapAdapterException(String, Exception, ErrorType)
+  href: api/VpnSDK.TapAdapterException.html#VpnSDK_TapAdapterException__ctor_System_String_Exception_ErrorType_
+  commentId: M:VpnSDK.TapAdapterException.#ctor(System.String,Exception,ErrorType)
+  fullName: VpnSDK.TapAdapterException.TapAdapterException(System.String, Exception, ErrorType)
+  nameWithType: TapAdapterException.TapAdapterException(String, Exception, ErrorType)
 - uid: VpnSDK.TapAdapterException.#ctor*
   name: TapAdapterException
   href: api/VpnSDK.TapAdapterException.html#VpnSDK_TapAdapterException__ctor_
@@ -4792,6 +5253,19 @@ references:
   isSpec: "True"
   fullName: VpnSDK.WireGuardConnectionConfigurationBuilder.Build
   nameWithType: WireGuardConnectionConfigurationBuilder.Build
+- uid: VpnSDK.WireGuardConnectionConfigurationBuilder.EnablePqc(System.Boolean)
+  name: EnablePqc(Boolean)
+  href: api/VpnSDK.WireGuardConnectionConfigurationBuilder.html#VpnSDK_WireGuardConnectionConfigurationBuilder_EnablePqc_System_Boolean_
+  commentId: M:VpnSDK.WireGuardConnectionConfigurationBuilder.EnablePqc(System.Boolean)
+  fullName: VpnSDK.WireGuardConnectionConfigurationBuilder.EnablePqc(System.Boolean)
+  nameWithType: WireGuardConnectionConfigurationBuilder.EnablePqc(Boolean)
+- uid: VpnSDK.WireGuardConnectionConfigurationBuilder.EnablePqc*
+  name: EnablePqc
+  href: api/VpnSDK.WireGuardConnectionConfigurationBuilder.html#VpnSDK_WireGuardConnectionConfigurationBuilder_EnablePqc_
+  commentId: Overload:VpnSDK.WireGuardConnectionConfigurationBuilder.EnablePqc
+  isSpec: "True"
+  fullName: VpnSDK.WireGuardConnectionConfigurationBuilder.EnablePqc
+  nameWithType: WireGuardConnectionConfigurationBuilder.EnablePqc
 - uid: VpnSDK.WireGuardConnectionConfigurationBuilder.SetBlockUntunneledTraffic(System.Boolean)
   name: SetBlockUntunneledTraffic(Boolean)
   href: api/VpnSDK.WireGuardConnectionConfigurationBuilder.html#VpnSDK_WireGuardConnectionConfigurationBuilder_SetBlockUntunneledTraffic_System_Boolean_

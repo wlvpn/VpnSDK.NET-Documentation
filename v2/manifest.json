@@ -18,7 +18,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.APIException.html",
-          "hash": "Vz/ZEJC3RG4cv/mFXK1T8nTry20ubNHKd7rKEa1irEw="
+          "hash": "Nvzf11sRvrXXb7tVx/Yrjz6SeGvOBrOQ2RK1I0t6AsQ="
         }
       },
       "is_incremental": false,
@@ -30,7 +30,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.AccountMetadataException.html",
-          "hash": "wYRg+sPQM1kgNiO5T9ZFziZ01Yvdd5EBE4RiJ5z5LWQ="
+          "hash": "JA+B3mlXUzg40l/xPdj+cV3a7xUSr6TvoCvT2eEKohA="
         }
       },
       "is_incremental": false,
@@ -42,7 +42,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.ApiTimeoutException.html",
-          "hash": "3C1qTMUJMylWtiZFjHGJIU32o2ux8rsXNxVjEft4tFs="
+          "hash": "zjckkw7iNkFUtpJr+iiSfKoaDX9fpkmgWCYANbtki+4="
         }
       },
       "is_incremental": false,
@@ -54,7 +54,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.AuthenticationException.html",
-          "hash": "JA53wpl7HTc2eVLeG1YvQc1CHBoN2wY726uH0H2V5/8="
+          "hash": "wFyBCtBNYHn80bK06ricdFd+Y19Tt/cBTObJ2SU18rE="
         }
       },
       "is_incremental": false,
@@ -66,7 +66,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.BaseSDKException.html",
-          "hash": "V6TjXjQQ8A9TPIAGFnSKqfktxMNQlj27abXk9+6SpzE="
+          "hash": "gZRt4xKQIfGS8JyDvIrAjnE+7GiouWGlboJij9ssn8Y="
         }
       },
       "is_incremental": false,
@@ -78,7 +78,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Common.Dns.DnsResolutionResult.html",
-          "hash": "lCX0Lw7d2VB4ISwGs1FjgPhRbIsePiJTNNFgENbP5eg="
+          "hash": "G2mhVJIv7WCVl1RTeZHrFPpjJBVBzoDYYlR4Qkji1zw="
         }
       },
       "is_incremental": false,
@@ -90,7 +90,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Common.Dns.IDnsRequestResolver.html",
-          "hash": "I4gnTMsLZeZWYOQX5HgIJp9mL2Jra5mp9wRSvXJt5LY="
+          "hash": "U9qy3fOu6csCAuKmovmeN0XUSx/8snyYUZvQB/GxH34="
         }
       },
       "is_incremental": false,
@@ -102,7 +102,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Common.Dns.html",
-          "hash": "y5NNxwbqxbqO37ohrwpQOwzIhnqcL5QZX0e0g5pscO0="
+          "hash": "lwVvcg6Od93ohVeNwHyZ1pL3/EauhpK1RWch//sZv58="
         }
       },
       "is_incremental": false,
@@ -114,7 +114,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Common.Enums.SplitTunnelMode.html",
-          "hash": "gEqZWX5opqv6ck51UzEA1KoOWJFZZ2HN9FJ0v7iHid0="
+          "hash": "B49861jTQobHqb3Bc1XZUXxWbRiVDbuR32iQawZGC3k="
         }
       },
       "is_incremental": false,
@@ -126,7 +126,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Common.Enums.html",
-          "hash": "9JgNs3zUblRPqEWfyeEsThk+H9Fak2nUVhoD/VOLE/g="
+          "hash": "sMxdAgIY+QL0Cynmszh1/zbxs0tbfyggzvUQxbYT5M4="
         }
       },
       "is_incremental": false,
@@ -138,7 +138,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Common.Settings.SplitTunnelApp.html",
-          "hash": "Nl4tMvUGLRkLfMmM5WH5neFc671iNAAR78KtCHt2OaA="
+          "hash": "/c+foTRlQjJp084LQgZkXPpV7ZWybCOV5YYp6S3XQ8Q="
         }
       },
       "is_incremental": false,
@@ -150,7 +150,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Common.Settings.SplitTunnelDomain.html",
-          "hash": "BSrRs+nYjf+n11u7pkLuqVr4bGUimXkthGpooqM0FiY="
+          "hash": "xsyEBxMR0NoBf7K1HrHYsnFyjjH7gfyE1IZUMZ0tpDc="
         }
       },
       "is_incremental": false,
@@ -162,7 +162,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Common.Settings.html",
-          "hash": "ys6bEnabokSujDZrZIQDsktZZrkipQgnnQcryBXdtc4="
+          "hash": "NCBll8UBeUYIETuXPTPck+OMFBKojWtIT3Gaw+I8iXk="
         }
       },
       "is_incremental": false,
@@ -174,7 +174,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.ConnectionAlreadyEstablishedException.html",
-          "hash": "RRTG6woyM2igLNvurrfk0+Q+z+EAyqWLtOgMEfmzz3Q="
+          "hash": "YGWlO2hOMmbAW8NZSlOG7YlFTXhHz+qzLCWa9x688ig="
         }
       },
       "is_incremental": false,
@@ -186,7 +186,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.ConnectionConfigurationBuilderBase.html",
-          "hash": "V9NHzRittmC407NL7hLFbkJ4dsS5BZQhXFvGmubdIFU="
+          "hash": "YtG7PXo3CxJQbX2F10tgHjDb+ryDr3hC+aCGkhSROFw="
         }
       },
       "is_incremental": false,
@@ -198,7 +198,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.ConnectionException.html",
-          "hash": "ko6ZnMaNDVRkxVNcdq5LkkLhpQkaOZCFzNAgDry7rNw="
+          "hash": "s3d5oJNNwOLASP+16oA3CZhIy9XBMnVXHT248XAKA78="
         }
       },
       "is_incremental": false,
@@ -210,7 +210,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.ConnectionTerminatedException.html",
-          "hash": "htKcUrR4GkM7TnIoCoxOMEBiruDU6NkE1oTCumt8Tlw="
+          "hash": "APZGDnFMGTRf1OxuZfIvuHOksWTTAwZ76MnXleEXdh4="
         }
       },
       "is_incremental": false,
@@ -222,7 +222,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.CoreException.html",
-          "hash": "65WSlJikOX3aQCju/TwwJRSNWKcG6bADn7BSydr8xfs="
+          "hash": "9clAIuG96Y2ghH23ACMXZe8DALk7QLbW2jhqYF+0DMQ="
         }
       },
       "is_incremental": false,
@@ -234,7 +234,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.DTO.ApiHttpError.html",
-          "hash": "PsEKKhj06EYO8L89XXXXunPJ8ZN0o+2/fEvzJR6u0HE="
+          "hash": "2Z5k6K/ICzZ5bJa0OXT1RqeA7QjOrQsrGKwz8BXHsOo="
         }
       },
       "is_incremental": false,
@@ -246,7 +246,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.DTO.ApiProxyError.html",
-          "hash": "OcJftbqyE1yIpNPzGSxLvgHIL24n6ht49DXEDKHc1K0="
+          "hash": "wxFs5XQRLYcyrOFdGj8xVl80OX/07ls4UaFn1+dnvRY="
         }
       },
       "is_incremental": false,
@@ -258,7 +258,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.DTO.ConnectionError.html",
-          "hash": "qcip/qCn4hjd/6DrOnFPe5zP+ZuqgG4czHw3NbPrHAA="
+          "hash": "y/CfMJWdP6xqEa2lQ2C2DMjEWIusqWY74+E1IfP1aLo="
         }
       },
       "is_incremental": false,
@@ -270,7 +270,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.DTO.ISDKError.html",
-          "hash": "41TXKgJCnSDViEkIXZiQkPmzmU8lvssvMEM5FWynKeU="
+          "hash": "VAtaKcNPY42GLdSNVJwD4K2AF2yCAVFlnIlD4vRzTHc="
         }
       },
       "is_incremental": false,
@@ -282,7 +282,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.DTO.NetworkGeolocation.html",
-          "hash": "kdiziO6ya+mXNsqsYxUGqAtilIwmLfdhDjRucePYda0="
+          "hash": "o72WHn7Wt8r3Ngd6g0kjRwPgksg0ifk7w9f+oY3S+Nw="
         }
       },
       "is_incremental": false,
@@ -294,7 +294,19 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.DTO.OpenVpnConfiguration.html",
-          "hash": "B9hoBErVwLWfX6QY2OARyQJzIdICddHBEM1P/OS5CjM="
+          "hash": "D6Zj7N5YXwQkaQLICoorTsl06+AVCnDSbAne7hV3KE8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/VpnSDK.DTO.QuantumEncryptionDiagnostics.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/VpnSDK.DTO.QuantumEncryptionDiagnostics.html",
+          "hash": "/93+zdfPB15GoRSPuYiQht6iVeBPyoedpD1ljAqu49o="
         }
       },
       "is_incremental": false,
@@ -306,7 +318,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.DTO.RasConfiguration.html",
-          "hash": "AmEe1orP6PekVc70CUQtLtP7+11p0xdVIArpwcKduBs="
+          "hash": "9uju5o2QoZyHcd/SKddJ0PaafEcSthpY4m4brN3IDF8="
         }
       },
       "is_incremental": false,
@@ -318,7 +330,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.DTO.WireguardConfiguration.html",
-          "hash": "LaIPOZgjfc1pUiEkLeN9sEiyp1/ctDkASVxYgs3Nufk="
+          "hash": "Xzn/6a6BPTh+qiJpJB2AarhsQ+k+vxddJffr0jn2fKk="
         }
       },
       "is_incremental": false,
@@ -330,7 +342,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.DTO.html",
-          "hash": "dOTFTIvFz8qWw5VGRyVwN+c0mzE8l3+k3wr41T3Xbyo="
+          "hash": "m++SJDIrRhN5HcVlLct9IiJuDFRLY5EbYtjDmOqEgio="
         }
       },
       "is_incremental": false,
@@ -342,7 +354,19 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.DataTransferEventArgs.html",
-          "hash": "+AveWEmKCQiq2aAI2M8Ipnx8FEraz7KXUle1ySJXUIU="
+          "hash": "dPCJ4YJy9FEi3NZYGJJu+s7nTmldxXsJunP/2lz3QCw="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/VpnSDK.DcoNotSupportedException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/VpnSDK.DcoNotSupportedException.html",
+          "hash": "pI+Aojxo/FrRmdlaaoI4XsJ3tFthDvu+SgKNDEJGnCg="
         }
       },
       "is_incremental": false,
@@ -354,7 +378,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.DnsConfigurationException.html",
-          "hash": "PhLVerfzaztiQhJSdJt7HAckR9v2nloalgaAbdIf5Xw="
+          "hash": "iyWZBGCRW29W08io6vbiFVL/anTJRDox5MA1Ed4om9I="
         }
       },
       "is_incremental": false,
@@ -366,7 +390,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.DoubleHopException.html",
-          "hash": "lU3r/bgl+ji+iFzwB1AxkW1+fwkk1JxZn2pfpksUqM8="
+          "hash": "9yRO6ACLIOCJp+LcJlehN/2vhX6rXHpJrxZsjGC/Z4o="
         }
       },
       "is_incremental": false,
@@ -378,7 +402,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.DoubleHopNotAvailableException.html",
-          "hash": "OTNgwoWQljYfe9moWA/++Nz2CaTHxdD817qYVvCkdxs="
+          "hash": "HBEpkZZnzuczTy9lnqcaGSwjxP9xx7TLBAEWAWYw5K4="
         }
       },
       "is_incremental": false,
@@ -390,7 +414,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.EmptyAvailableVpnProtocolsException.html",
-          "hash": "abdF3o1cUaWjvkQoAwShJdyj+W5v5ZGhsqfuuG7kda0="
+          "hash": "YVAfdMk4h1vPzvc1TNkXlHMntyRo9SC4MnIMUtNdcaA="
         }
       },
       "is_incremental": false,
@@ -402,7 +426,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.EndpointsUnreachableException.html",
-          "hash": "YjvptfPbAkfkVIyb+18O0Urgv8xeosSsOkSQC5yDjeU="
+          "hash": "G4IFk3VJfNJDE467eWj9DVPxacEZBwrk/F6zX+k1bK0="
         }
       },
       "is_incremental": false,
@@ -414,7 +438,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Enums.AccountStatus.html",
-          "hash": "HVdo2EddqVRF3QTzS0vZurb530+OO+Kt2D5ybG4HtOw="
+          "hash": "Vd+jRHvhqA+/d3wHNXTBXYXlTwznd4e2MsSK/bErulc="
         }
       },
       "is_incremental": false,
@@ -426,7 +450,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Enums.AuthenticationStatus.html",
-          "hash": "sgVAzlv1LywOjbOrvZyZs5G/lrUK+1+7yoCEavnXpG8="
+          "hash": "lL20YLGCCRTshyHFU5k/tDZqWg5cusaGifcrBAOUbeY="
         }
       },
       "is_incremental": false,
@@ -438,7 +462,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Enums.ConnectionStatus.html",
-          "hash": "yOBoox6IiuPTaPvPP0QhqszozU5Dxz+dCAnVDs9BtRU="
+          "hash": "p+V7osfaZknbnsdJ/Le0wf36sZTqasxwieNu8WEOz0o="
         }
       },
       "is_incremental": false,
@@ -450,7 +474,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Enums.DnsFilteringMode.html",
-          "hash": "7T13G9LsonghbPBVfHzvp6W3IXXPnm8+0pj0oWWiHio="
+          "hash": "YKmbxYDom4OEMTQXkS6cShQ6Lwp8wFvVX0YDmPqGT0k="
         }
       },
       "is_incremental": false,
@@ -462,7 +486,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Enums.Driver.html",
-          "hash": "pKjtRNWOmRmvXPMa0hSLi+29lc/FaWPp0bWecAIuYdg="
+          "hash": "FCwfLvUqCEI0lJINfi6S+Mst3ceGQWsNAAY8/Wa6BWI="
         }
       },
       "is_incremental": false,
@@ -474,7 +498,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Enums.DriverInstallResult.html",
-          "hash": "O5OItYppCrveeR/BrpjjkSMzXsAB6SfxQIZmbA0TQ20="
+          "hash": "XDGc6brK1y1Ni7Fo/IBf4df8u4/j7+n0s5DKkNlDXOs="
         }
       },
       "is_incremental": false,
@@ -486,7 +510,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Enums.DriverUninstallResult.html",
-          "hash": "y0LIWLYg08ZD5kFOIfyAZkVmaw0f0OxC0w+5bvmsI2Y="
+          "hash": "3uHB3YhEg4jSPOFPEWz00Q1aL0RIqznaRuQwEmolETg="
         }
       },
       "is_incremental": false,
@@ -498,7 +522,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Enums.ErrorType.html",
-          "hash": "Ud3unUyH2zvYzG/+HZ/wDbo5SQx04eS+1U9GzeuOXEU="
+          "hash": "xdSpAWHfGpJKdmFAqNNwImQYPNi2fLyJVdSvWp5ierM="
         }
       },
       "is_incremental": false,
@@ -510,7 +534,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Enums.LoadLevel.html",
-          "hash": "yGU5bgxZDvcSxoS3lbaJIpncumd45LMAchS5V2zthKQ="
+          "hash": "kigh3zKvGLwD+24k5m3fNvLSuCsdDIQBotgTgrrfq3c="
         }
       },
       "is_incremental": false,
@@ -522,7 +546,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Enums.NetworkConnectionType.html",
-          "hash": "/HGWiLxFbQ9+AurxK84mVuZsuTzDafp22XW6B1lklUk="
+          "hash": "T3+AZuRhYWz2J+YqcwGOvpPTXATmKVXodlQ6Wuyx43o="
         }
       },
       "is_incremental": false,
@@ -534,7 +558,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Enums.NetworkProtocolType.html",
-          "hash": "GH2RJisw5qJeHQtdAZSnbOoWQ7s+XbT/nq2tfmVz+F8="
+          "hash": "cZyu8Tw5Q8WL5HjL353RD8+k+6z8b4aMv9fGxVK5vbY="
         }
       },
       "is_incremental": false,
@@ -546,7 +570,19 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Enums.OpenVpnCipherType.html",
-          "hash": "zC2UOvtBAtW43h57n0+DvoznByI7wOE56o1cB2TUrB8="
+          "hash": "BmCLX+I5HW0K0wd9HTHvhs6Q91aRqHzzKae2RWQE4Kk="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/VpnSDK.Enums.OpenVpnConnectionMode.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/VpnSDK.Enums.OpenVpnConnectionMode.html",
+          "hash": "U2RhLmZ1wui8yWsy33OHyeKN2Ja3wEa12JNlH2JK0mg="
         }
       },
       "is_incremental": false,
@@ -558,7 +594,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Enums.OpenVpnLogLevel.html",
-          "hash": "0dkL7DBTr3lke1+pGCmXiQ/squOD4FdGq2M5fH0/naQ="
+          "hash": "jg6/wBIP8M/YTz/rFpPGgBLKbMrRD+2L/Zlb5Q9HPKU="
         }
       },
       "is_incremental": false,
@@ -570,7 +606,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Enums.OperationStatus.html",
-          "hash": "sYYg15UXBjvBI4oi6lFPTZpkL2xALpOfu1rt74Mcu3I="
+          "hash": "qEmAnlKsJUVH3umx8u+UoeHw/DerhcQrLNMVwlzaFio="
         }
       },
       "is_incremental": false,
@@ -582,7 +618,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Enums.RefreshLocationListStatus.html",
-          "hash": "A0/qsJuXj0nHtslhQcZlF5dlHA3dNICOBV0HFdTFz8U="
+          "hash": "rL3nh+1DlB2jX9jLj6Y9CfJgaOoMbdl3J00APvQ1esk="
         }
       },
       "is_incremental": false,
@@ -594,7 +630,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Enums.UserEntitlement.html",
-          "hash": "1iFiOtP5KPYq7ikQa1UyRWlD3dx45+KTGm+G1o3JeNI="
+          "hash": "yFm3y0w4mbeTUHWN3ObJFZdpKqyrV0vQfsHA4QgIKDI="
         }
       },
       "is_incremental": false,
@@ -606,7 +642,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Enums.html",
-          "hash": "P/ge8+okU/aN0Lv7uGH0Np2o9eEcAjBQUgV57ju02BY="
+          "hash": "PCZw3kU/GIQ2j2Aje9z/w6/ssfoaCqymNflaBfq3uJ0="
         }
       },
       "is_incremental": false,
@@ -618,7 +654,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Extensions.ExceptionExtensions.html",
-          "hash": "Y16I+T5+bsImeHqM4xSWKl8qrr8hnqnxEWySgvvXN44="
+          "hash": "FhNXpEykpj38+plDLp8nYb7dyVb1GG892ysZUJAw4II="
         }
       },
       "is_incremental": false,
@@ -630,7 +666,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Extensions.LocationExtensions.html",
-          "hash": "yuZFsXReCz1HjQCl0My9PbhU6V0+Yv2kvJPZIWeodX4="
+          "hash": "o4LKfaIPY6hpJVYcbMLqPvntKfkXYLxdoIqzkIyMDbY="
         }
       },
       "is_incremental": false,
@@ -642,7 +678,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Extensions.RegionLoadChecker.html",
-          "hash": "CYcRfXVoFZtux//AH3gCs2hA8TKKoHscwUqGmdObNFI="
+          "hash": "YBHUDiy/1DXttjVCynLM4pbj52QptmEnQIzjxcp9Fgs="
         }
       },
       "is_incremental": false,
@@ -654,7 +690,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Extensions.html",
-          "hash": "cL09ui/SbVv4vhKDOWAwo/bzd3JWiJOIim3KvAAqAlQ="
+          "hash": "4DODcbK2qXMSJZ1XTnV1lUKktmCqntz3z1e+soCdGQo="
         }
       },
       "is_incremental": false,
@@ -666,7 +702,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.FeatureNotAvailableException.html",
-          "hash": "WavX8Dag+dXXzS2xrH/s6XqISTmgHUCDyS+Kr66r4ok="
+          "hash": "4GrLjoKCc12S19t0hiA67aFQvHeVqhBY5xH2ZkYKQw0="
         }
       },
       "is_incremental": false,
@@ -678,7 +714,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.FetchLocationsException.html",
-          "hash": "i1sQ6OPq2vBdTrj1ZaUWFcK/Rl7FzUun9jWuQKHULgk="
+          "hash": "g8GJS6fq7SFq38lqaaKLO8oAL/AeS5kKkrTUN+s6sck="
         }
       },
       "is_incremental": false,
@@ -690,7 +726,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.HTTPException.html",
-          "hash": "4lqrkGrxSq9iyxQbXkJl95GGnhEObKSq5Db2F0rmJnU="
+          "hash": "SUsim9HecUL3dIROiBkJYD82cl7gwM5KyiZ0rwoS1G4="
         }
       },
       "is_incremental": false,
@@ -702,7 +738,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Helpers.BatchPingUtility.html",
-          "hash": "Xx3eAn266WK3WLt/XQ9biA2qUN5xHktbrS9kBKyL8zs="
+          "hash": "5CJ8/JTWKT/jV/o/Bs8FbBJGLI+T4J8D0C0BNqVJbZ4="
         }
       },
       "is_incremental": false,
@@ -714,7 +750,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Helpers.VersionHelper.html",
-          "hash": "dCuDv+wl+ZFgVexghzAuTQ/Fa8HM+qjO4h6t7J1Hdxw="
+          "hash": "Aq7BIQhzBVkRjd38KbSJ49XqyQ/8FTxacgf+QLXfQ0o="
         }
       },
       "is_incremental": false,
@@ -726,7 +762,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Helpers.VpnProtocolDiagnostics.html",
-          "hash": "vWBAstBr7pL0ezSxsl99+Y/SLFiZoezmSNFg82+zohE="
+          "hash": "6E5datf3NpKpSsx+2M+Vh5wgkljunzkO8rEY41B7Mow="
         }
       },
       "is_incremental": false,
@@ -738,7 +774,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Helpers.html",
-          "hash": "yZm1O+tHDGVGSct2ki0KW+HNwM3saWLedq6nsyx6IL0="
+          "hash": "mU4E+z5JSZXHi/+q/tLC4qddaxzKIw5xvdaTi1QpIRw="
         }
       },
       "is_incremental": false,
@@ -750,7 +786,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Interfaces.IBestAvailable.html",
-          "hash": "Yzh8LrJrPSi5eJTyISjVIVZrt5ihZiZiD3sKZpj9fcw="
+          "hash": "qPlfuW4QaXendqcYHo4WzTWd1BxPO1MjdapJ4KyLwbg="
         }
       },
       "is_incremental": false,
@@ -762,7 +798,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Interfaces.IConnectionConfiguration.html",
-          "hash": "dBNzjKPNcUn8YraJSzItvQuTQxnb8mnnBX83PRBwek0="
+          "hash": "ErtPdgGYyoq2iiBjEPotRXWfJFCgsXRTXrb8pcT/YOc="
         }
       },
       "is_incremental": false,
@@ -774,7 +810,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Interfaces.IConnectionInfo.html",
-          "hash": "fECCiCuqBZNNnhGZjEuTst7JVkrRPYUGqCBIu66qHpw="
+          "hash": "XziMOJGOFdEF4xV0AZjJPljpKRygEbwN2wSBEnCsB04="
         }
       },
       "is_incremental": false,
@@ -786,7 +822,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Interfaces.IDoubleHopConfiguration.html",
-          "hash": "KOjWM3NdvAfYz5lB5WX7Jy/BxvnCmJpBkn3DRWXw6uU="
+          "hash": "y1SJWRqXWjKlFjE464fLwUObZLTv3TCaKIR34RefbtU="
         }
       },
       "is_incremental": false,
@@ -798,7 +834,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Interfaces.ILocation.html",
-          "hash": "liu0CyFYD1YusJXgg+eJe0ogx31TYeI2dOhMJ0RaAcA="
+          "hash": "4T98G2eAKczDWQmo04o90poi2ARYKqu4uNdKBLjsfYM="
         }
       },
       "is_incremental": false,
@@ -810,7 +846,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Interfaces.IOpenVpnConnectionConfiguration.html",
-          "hash": "oHa6KT1Imq7YrXxU2h3aAt667g0TgL7ARxbcdD2DRDA="
+          "hash": "b8q7DVQZH+Xf3pAm6JOVc2rImyye02xsgH26jEg6ZM4="
         }
       },
       "is_incremental": false,
@@ -822,7 +858,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Interfaces.IRasConnectionConfiguration.html",
-          "hash": "kyYQ6bnjx62qvURgmWj1OzNmuFjm+mWMZG3hoYp2D/k="
+          "hash": "0NHvixOHK4gF/csElFbB/EGUMBmqTZhs7c1MjCU6a/8="
         }
       },
       "is_incremental": false,
@@ -834,7 +870,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Interfaces.IRegion.html",
-          "hash": "mmQY+rDsdaJRbOnDTGaRclReE+YU4mttQwu98qgyGR8="
+          "hash": "Xs+YV7woU4kNdZ9ZcKIBnkLm13yo6tyQpGFNeII1BIM="
         }
       },
       "is_incremental": false,
@@ -846,7 +882,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Interfaces.ISDK.html",
-          "hash": "5tmoj57aIZHRmzNc5xWhgm3ROBi3/zUMzaBHFwwpxGg="
+          "hash": "emiKw4mopLLa/KJEW5QetJWFyhcUreInTDwaJoxnlaE="
         }
       },
       "is_incremental": false,
@@ -858,7 +894,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Interfaces.IUser.html",
-          "hash": "02TGbW/EKqYKRyM6Bc0aMqXTFmqMdQaC28Z8lFOvesI="
+          "hash": "RVQxqb8rGfXF74D1fkbKnSBjmdUHK9zsyVm59VntCJ8="
         }
       },
       "is_incremental": false,
@@ -870,7 +906,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Interfaces.IWireGuardConnectionConfiguration.html",
-          "hash": "7jSxJ6iwRXdaUAosuF7/mSIeMvt3agth2a/XQjmxY6w="
+          "hash": "zPfQPjIPk0VYp4Eey1hzCAW407aDdHMcxVveAcs7988="
         }
       },
       "is_incremental": false,
@@ -882,7 +918,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.Interfaces.html",
-          "hash": "jiVm50vshQjAz3TCYA62l49ahBjV1J6U8i2hNgN49bc="
+          "hash": "0gBKKEwaVgmnUlof/bJd8D+MGTnvZlrbzMRYmVbVNxc="
         }
       },
       "is_incremental": false,
@@ -894,7 +930,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.InvalidAccountException.html",
-          "hash": "2aQNb8KfMEZ0h6hVozVnn/vw2GWNzM8jfffA696/eFo="
+          "hash": "luNC/7M+dWxbd8oArqMsqz4Pgl7r734Fk89fePqmY5k="
         }
       },
       "is_incremental": false,
@@ -906,7 +942,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.InvalidConfigurationException.html",
-          "hash": "ukFi76ZcdGrN/ShRoeZf/hLPKLoQqg6wCXHYRhMR0ws="
+          "hash": "RJNTlLXRVjeRbrftKF8Kejah1pCCla0mNkKRDG7H2gM="
         }
       },
       "is_incremental": false,
@@ -918,7 +954,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.InvalidDoubleHopConfigurationException.html",
-          "hash": "1RN9mUDlG4iMecGyrvu3JBxgMqSjWLbDaU3FERqq3tw="
+          "hash": "PeejDR3mokmHSz0sWjMcRv5YxjdGOoOsTBkMdQ70hhA="
         }
       },
       "is_incremental": false,
@@ -930,7 +966,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.InvalidServerException.html",
-          "hash": "/XnBf2IlE+c71Od3+wCmfg1aeKyKhoSH7Gy5Ns2yHRM="
+          "hash": "GiIqvLgGTaL9vDQOUA4WK0pJ9GQmlwAnqC1xbjtRaBc="
         }
       },
       "is_incremental": false,
@@ -942,7 +978,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.NotAuthorizedException.html",
-          "hash": "Z3gwE/hC4i144j0HYj3RgYSa7/6WjxL9pZ0W9aGfLRw="
+          "hash": "cPNZkf4NH6qHYgc9CUKnabVvU5Nw3PdUBQ/0qTgBIRI="
         }
       },
       "is_incremental": false,
@@ -954,7 +990,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.NotElevatedException.html",
-          "hash": "XSyIeYpnPBB5LENVO24TkVIb4OKxz1rLiAf2HtPb3Ks="
+          "hash": "ktf7HPldKwRtw0DKN3kJ8LmOnLAoCR9RkeoxL2MIYYE="
         }
       },
       "is_incremental": false,
@@ -966,7 +1002,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.NullLocationException.html",
-          "hash": "gcGndYppkUZhEq8VsabwQsXt8M99ZVqAUpaqQB1JWNE="
+          "hash": "tkR7GwhlNmHt21KwHNCYxBLfMe2h6OQOG+WIBrAiS+A="
         }
       },
       "is_incremental": false,
@@ -978,7 +1014,19 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.OAuthException.html",
-          "hash": "OewrT4Pott27BYI/xd8HQ+2QDIhKRfRkYXC8h7xr0yg="
+          "hash": "Ow9eF1QHtvjzY3KL1soHp8DhGQVSSi0pF7PbsIKkqUw="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/VpnSDK.OpenVPNAdapterException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/VpnSDK.OpenVPNAdapterException.html",
+          "hash": "oZHcdUey2FLnkhFmKuSYPxSHIoxYh7Dc8sXDGhMu1nM="
         }
       },
       "is_incremental": false,
@@ -990,7 +1038,19 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.OpenVpnConnectionConfigurationBuilder.html",
-          "hash": "+ebJJvfBM5mwce7nTRH4G5bytV6QR3bLMDtiRZTfalU="
+          "hash": "N4Z9GIJS0iod7msDA6/m/lrIWivNWkFv+qHDXAm/xf8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/VpnSDK.QuantumEncryptionKeyExchangeException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/VpnSDK.QuantumEncryptionKeyExchangeException.html",
+          "hash": "rAF/RBIikqGSp6uHrBGR/wVk1g5gI5Io169/TTOZblw="
         }
       },
       "is_incremental": false,
@@ -1002,7 +1062,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.RasConnectionConfigurationBuilder.html",
-          "hash": "2wUOHDquuIs7+gN05Qyrja9V4+3N/zahk53flP3+fTs="
+          "hash": "90nNBYgY1xZEmIIXjurVesZEsy0iCDN9H9IhR34gsLI="
         }
       },
       "is_incremental": false,
@@ -1014,7 +1074,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.ReconnectOnPowerEventException.html",
-          "hash": "tZK57rV6MrIYwUj6zrImVK5OiAptIBd/ByEP1FNtp/k="
+          "hash": "CX1DYHL+69X1Ek+QryVb4LUFTn8Gr8UWOD8T8sM+DbY="
         }
       },
       "is_incremental": false,
@@ -1026,7 +1086,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.SDKBuilder-1.html",
-          "hash": "Co+Dm4VCXUvmCowKJ30qJfnB5UWhToYCHChn7GjXW5Y="
+          "hash": "W/OKMX9jAyIQXfHo86DGjtBSIsmOts1BjBgGTEVRPCM="
         }
       },
       "is_incremental": false,
@@ -1038,7 +1098,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.SDKChangeEventHandler-1.html",
-          "hash": "SwnOMitFK5p5qbc2v0Nl6tEemYjovr9yUSPwdoFxfkA="
+          "hash": "W999mWSAn0pri3wNty2vIC9ayLNZ9bWoYXNKcOtpMC8="
         }
       },
       "is_incremental": false,
@@ -1050,7 +1110,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.SDKEventHandler-1.html",
-          "hash": "ZLtnuqRtahQqfffE1OzbWWifGMcFsJb0S2oYffy8tJc="
+          "hash": "yKhd0VssDYTvzSYcZSn1sHGZzDe/LaOHo+WBEf8NUKw="
         }
       },
       "is_incremental": false,
@@ -1062,7 +1122,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.SDKEventHandler.html",
-          "hash": "nv1/J0b1GdfysV6pcK7X3AeqIckI2gcQFVMWr7pN+VE="
+          "hash": "+a5IHIRo9k5+vgfkNeL7vADXq5z5EJ70oby97o94bHo="
         }
       },
       "is_incremental": false,
@@ -1074,7 +1134,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.SDKOperationEventHandler-1.html",
-          "hash": "TvatyS2BN3wTjmudz9T0oTkaH8Ky6zhoTNg8d9s+PT0="
+          "hash": "M4oPXn5+tY9XfK8vPmToeoyt6cT625jSbxsQQH/xHeY="
         }
       },
       "is_incremental": false,
@@ -1086,7 +1146,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.SDKOperationEventHandler.html",
-          "hash": "TbK6Dx0hWnin8RgVHAIe2HkNU7xObF+NSsP/LnmwoJ8="
+          "hash": "s0yVLLCbNmxpCYR+WABKdzexnE9sihRluoIS7/mpYgI="
         }
       },
       "is_incremental": false,
@@ -1098,7 +1158,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.ServerListException.html",
-          "hash": "wzRPtEM3NDoPkhtdS8sOJ0SGBabpDwjXU5E/2axq3WQ="
+          "hash": "scuWkekoOoGCUS9Fg3DLa5DqvC33nvfrgjs15IzXW+I="
         }
       },
       "is_incremental": false,
@@ -1110,7 +1170,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.TapAdapterException.html",
-          "hash": "5knP7XBNVv1h1SNCwWRv7lMCFmmqYglLqYmjhzOGu9g="
+          "hash": "qksoCQKiQigwqHWYGPbyP2Y2PTci4GuXDJPeWJCK7lo="
         }
       },
       "is_incremental": false,
@@ -1122,7 +1182,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.UnknownErrorException.html",
-          "hash": "V0KxV1glkhSa6hW4cMdhKfCPme+v1RwSLAqurBbkToY="
+          "hash": "IVdXDQL1B7FfcNttpvRC57hyHrBY+kAEzSzgYvc3giI="
         }
       },
       "is_incremental": false,
@@ -1134,7 +1194,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.UnsupportedProtocolException.html",
-          "hash": "V3cBP+eeicbukfOhh00yNej8BI+eGA/Kmy0L7xpmRQI="
+          "hash": "jmfDKHM5KRA6u1onuwluaxmcinrzXNlO8sONuDpekbI="
         }
       },
       "is_incremental": false,
@@ -1146,7 +1206,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.VPNAuthenticationException.html",
-          "hash": "Z0+DTeQTLeRGH85a8t1XqhUAa/N2hOrOK3uQODqU3IE="
+          "hash": "2qIAGHxiU+QFOrR2mPoDgByX0Co0yjx5BiAzifXrkUk="
         }
       },
       "is_incremental": false,
@@ -1158,7 +1218,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.VpnException.html",
-          "hash": "dAxiyCQkGieKM+XKvsjbs16ERp9CqKn3X0cg/dPAwu0="
+          "hash": "08KXq0Y/5oeIdEQM7faYUGC8NEEXFABZBVxDmlr+mbI="
         }
       },
       "is_incremental": false,
@@ -1170,7 +1230,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.VpnHostServiceException.html",
-          "hash": "GhxHQWc/0zow4yjK2O5PKb5JIL982EVOGsFMka0zgQQ="
+          "hash": "dA8Qzt66Be1x4u49hwiYFNk2tKZnfOt3FGI5SamglHg="
         }
       },
       "is_incremental": false,
@@ -1182,7 +1242,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.VpnHostServiceFileNotFoundException.html",
-          "hash": "lhX1Q1IL7zzeBsZ2aJELxI+ahVH8WzzdbVIfQ91WL8Y="
+          "hash": "gZbcHv8ajWuKR2OU/6sVDUl4X/ri/lI5+kB0iL3dOqw="
         }
       },
       "is_incremental": false,
@@ -1194,7 +1254,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.WFPException.html",
-          "hash": "CNnEriwVw7c1l05y5Lx4ZPVPuJdNzMO49Q6sc4GbaiA="
+          "hash": "XvlGXkSGNMoICa9iznFlwVRl51oyzQ2gzD5E592RtOQ="
         }
       },
       "is_incremental": false,
@@ -1206,7 +1266,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.WireGuardAPIException.html",
-          "hash": "fGHZIXTxxfwXI9VNhXY4t1x4KJQqoPFGUK7lvkS4D54="
+          "hash": "tsqV9/9/E+0IhSG3Yz6X4yRT3tf9rKLSmTFC5uDqdxU="
         }
       },
       "is_incremental": false,
@@ -1218,7 +1278,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.WireGuardConnectionConfigurationBuilder.html",
-          "hash": "1LWZlwBHDeTd3lsoDIl/4pxXQ2G97nFztvBFPCxGETg="
+          "hash": "dT+8Cj0Yh8XHFHUmMzJ+DT6L+8bI9mZ9LdIeYsV3fds="
         }
       },
       "is_incremental": false,
@@ -1230,7 +1290,7 @@
       "output": {
         ".html": {
           "relative_path": "api/VpnSDK.html",
-          "hash": "KlR8QmsPM9IZTsyfQMQ+JSu06aX47D8OPjQzxd4OibY="
+          "hash": "EFJs+q7ZiEY3clCYOUfmxaqYw4ae2+dzvxZaCnB5nco="
         }
       },
       "is_incremental": false,
@@ -1242,7 +1302,7 @@
       "output": {
         ".html": {
           "relative_path": "api/index.html",
-          "hash": "TAXTG9yToPxvjNmKyYvVfiCGin85RPh1KsT2uiwmdQs="
+          "hash": "JZM7usGWO7ivVS4/1SuzuA3E4ItHgA9ZHIzYPLeW0QU="
         }
       },
       "is_incremental": false,
@@ -1254,7 +1314,7 @@
       "output": {
         ".html": {
           "relative_path": "api/toc.html",
-          "hash": "f4Dk6qxnIpyvXGpLkZQ9qP4h9bXSpq7ZbQuDnEGS5eE="
+          "hash": "3WgAu5WXl10P5y/n19koF0ZjDj+7lHnJEM2TrtQ/3V0="
         }
       },
       "is_incremental": false,
@@ -1338,7 +1398,7 @@
       "output": {
         ".html": {
           "relative_path": "articles/sdk-changelog.html",
-          "hash": "LyFdaPAfp1wovJ+4jj9ZKkWvEmF3Zn1sjDgZySWSfkE="
+          "hash": "W+xBv3Lp4CNX8kQ+HBGQJ0fJd9/WWOBg0Ab+dLMTkjY="
         }
       },
       "is_incremental": false,
@@ -1478,7 +1538,7 @@
         "ManagedReferenceDocumentProcessor": {
           "can_incremental": false,
           "incrementalPhase": "build",
-          "total_file_count": 102,
+          "total_file_count": 107,
           "skipped_file_count": 0
         },
         "ResourceDocumentProcessor": {

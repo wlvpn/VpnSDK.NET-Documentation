@@ -130,6 +130,9 @@
                             <a href="VpnSDK.DataTransferEventArgs.html" title="DataTransferEventArgs" class="">DataTransferEventArgs</a>
                           </li>
                           <li class="">
+                            <a href="VpnSDK.DcoNotSupportedException.html" title="DcoNotSupportedException" class="">DcoNotSupportedException</a>
+                          </li>
+                          <li class="">
                             <a href="VpnSDK.DnsConfigurationException.html" title="DnsConfigurationException" class="">DnsConfigurationException</a>
                           </li>
                           <li class="">
@@ -177,8 +180,14 @@
                           <li class="">
                             <a href="VpnSDK.OAuthException.html" title="OAuthException" class="">OAuthException</a>
                           </li>
+                          <li class="">
+                            <a href="VpnSDK.OpenVPNAdapterException.html" title="OpenVPNAdapterException" class="">OpenVPNAdapterException</a>
+                          </li>
                           <li class="active">
                             <a href="VpnSDK.OpenVpnConnectionConfigurationBuilder.html" title="OpenVpnConnectionConfigurationBuilder" class="active">OpenVpnConnectionConfigurationBuilder</a>
+                          </li>
+                          <li class="">
+                            <a href="VpnSDK.QuantumEncryptionKeyExchangeException.html" title="QuantumEncryptionKeyExchangeException" class="">QuantumEncryptionKeyExchangeException</a>
                           </li>
                           <li class="">
                             <a href="VpnSDK.RasConnectionConfigurationBuilder.html" title="RasConnectionConfigurationBuilder" class="">RasConnectionConfigurationBuilder</a>
@@ -295,6 +304,9 @@
                             <a href="VpnSDK.DTO.OpenVpnConfiguration.html" title="OpenVpnConfiguration" class="">OpenVpnConfiguration</a>
                           </li>
                           <li class="">
+                            <a href="VpnSDK.DTO.QuantumEncryptionDiagnostics.html" title="QuantumEncryptionDiagnostics" class="">QuantumEncryptionDiagnostics</a>
+                          </li>
+                          <li class="">
                             <a href="VpnSDK.DTO.RasConfiguration.html" title="RasConfiguration" class="">RasConfiguration</a>
                           </li>
                           <li class="">
@@ -341,6 +353,9 @@
                           </li>
                           <li class="">
                             <a href="VpnSDK.Enums.OpenVpnCipherType.html" title="OpenVpnCipherType" class="">OpenVpnCipherType</a>
+                          </li>
+                          <li class="">
+                            <a href="VpnSDK.Enums.OpenVpnConnectionMode.html" title="OpenVpnConnectionMode" class="">OpenVpnConnectionMode</a>
                           </li>
                           <li class="">
                             <a href="VpnSDK.Enums.OpenVpnLogLevel.html" title="OpenVpnLogLevel" class="">OpenVpnLogLevel</a>
@@ -456,9 +471,6 @@
     <div>
       <a class="xref" href="VpnSDK.ConnectionConfigurationBuilderBase.html#VpnSDK_ConnectionConfigurationBuilderBase_ExitLocation">ConnectionConfigurationBuilderBase.ExitLocation</a>
     </div>
-    <div>
-      <a class="xref" href="VpnSDK.ConnectionConfigurationBuilderBase.html#VpnSDK_ConnectionConfigurationBuilderBase_Validate">ConnectionConfigurationBuilderBase.Validate()</a>
-    </div>
   </div>
   <h6><strong>Namespace</strong>: <a class="xref" href="VpnSDK.html">VpnSDK</a></h6>
   <h6><strong>Assembly</strong>: cs.temp.dll.dll</h6>
@@ -466,6 +478,88 @@
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public class OpenVpnConnectionConfigurationBuilder : ConnectionConfigurationBuilderBase</code></pre>
   </div>
+  <h5 id="VpnSDK_OpenVpnConnectionConfigurationBuilder_remarks"><strong>Remarks</strong></h5>
+  <div class="markdown level0 remarks"><p>All connections use <see cref="!:OpenVpnCipherType.AES_256_GCM"></see>. Port is resolved at <a class="xref" href="VpnSDK.OpenVpnConnectionConfigurationBuilder.html#VpnSDK_OpenVpnConnectionConfigurationBuilder_Build">Build()</a> time:
+Scramble always uses <a class="xref" href="VpnSDK.OpenVpnConnectionConfigurationBuilder.html#VpnSDK_OpenVpnConnectionConfigurationBuilder_ScramblePort">ScramblePort</a>, DCO always uses <a class="xref" href="VpnSDK.OpenVpnConnectionConfigurationBuilder.html#VpnSDK_OpenVpnConnectionConfigurationBuilder_DcoPort">DcoPort</a>,
+Standard uses the <a class="xref" href="VpnSDK.OpenVpnConnectionConfigurationBuilder.html#VpnSDK_OpenVpnConnectionConfigurationBuilder_SetPort_System_UInt16_">SetPort(UInt16)</a> value if provided, otherwise <a class="xref" href="VpnSDK.OpenVpnConnectionConfigurationBuilder.html#VpnSDK_OpenVpnConnectionConfigurationBuilder_DefaultStandardModePort">DefaultStandardModePort</a>.</p>
+</div>
+  <h3 id="fields">Fields
+  </h3>
+  
+  
+  <h4 id="VpnSDK_OpenVpnConnectionConfigurationBuilder_DcoPort" data-uid="VpnSDK.OpenVpnConnectionConfigurationBuilder.DcoPort">DcoPort</h4>
+  <div class="markdown level1 summary"><p>The fixed port used when Data Channel Offload (DCO) is enabled.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const ushort DcoPort = 8080</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.UInt16</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
+  <h4 id="VpnSDK_OpenVpnConnectionConfigurationBuilder_DefaultStandardModePort" data-uid="VpnSDK.OpenVpnConnectionConfigurationBuilder.DefaultStandardModePort">DefaultStandardModePort</h4>
+  <div class="markdown level1 summary"><p>Default port used for standard OpenVPN connection.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const ushort DefaultStandardModePort = 1194</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.UInt16</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
+  <h4 id="VpnSDK_OpenVpnConnectionConfigurationBuilder_ScramblePort" data-uid="VpnSDK.OpenVpnConnectionConfigurationBuilder.ScramblePort">ScramblePort</h4>
+  <div class="markdown level1 summary"><p>The fixed port used when Scramble is enabled.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const ushort ScramblePort = 3074</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.UInt16</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
   <h3 id="methods">Methods
   </h3>
   
@@ -499,7 +593,7 @@
   
   <a id="VpnSDK_OpenVpnConnectionConfigurationBuilder_SetCipher_" data-uid="VpnSDK.OpenVpnConnectionConfigurationBuilder.SetCipher*"></a>
   <h4 id="VpnSDK_OpenVpnConnectionConfigurationBuilder_SetCipher_OpenVpnCipherType_" data-uid="VpnSDK.OpenVpnConnectionConfigurationBuilder.SetCipher(OpenVpnCipherType)">SetCipher(OpenVpnCipherType)</h4>
-  <div class="markdown level1 summary"><p>Sets the OpenVPN cipher.</p>
+  <div class="markdown level1 summary"><p>Sets the OpenVPN cipher. No-op — all connections use AES-256-GCM.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
   <h5 class="decalaration">Declaration</h5>
@@ -520,6 +614,51 @@
         <td><span class="xref">OpenVpnCipherType</span></td>
         <td><span class="parametername">cipherType</span></td>
         <td><p>Type of the cipher.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="VpnSDK.OpenVpnConnectionConfigurationBuilder.html">OpenVpnConnectionConfigurationBuilder</a></td>
+        <td><p>OpenVpnConnectionConfigurationBuilder.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
+  <a id="VpnSDK_OpenVpnConnectionConfigurationBuilder_SetDco_" data-uid="VpnSDK.OpenVpnConnectionConfigurationBuilder.SetDco*"></a>
+  <h4 id="VpnSDK_OpenVpnConnectionConfigurationBuilder_SetDco_System_Boolean_" data-uid="VpnSDK.OpenVpnConnectionConfigurationBuilder.SetDco(System.Boolean)">SetDco(Boolean)</h4>
+  <div class="markdown level1 summary"><p>Sets whether to use Data Channel Offload (DCO).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public OpenVpnConnectionConfigurationBuilder SetDco(bool dco)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td><span class="parametername">dco</span></td>
+        <td><p>If <code>true</code>, enables DCO mode.</p>
 </td>
       </tr>
     </tbody>
@@ -646,7 +785,7 @@
   
   <a id="VpnSDK_OpenVpnConnectionConfigurationBuilder_SetPort_" data-uid="VpnSDK.OpenVpnConnectionConfigurationBuilder.SetPort*"></a>
   <h4 id="VpnSDK_OpenVpnConnectionConfigurationBuilder_SetPort_System_UInt16_" data-uid="VpnSDK.OpenVpnConnectionConfigurationBuilder.SetPort(System.UInt16)">SetPort(UInt16)</h4>
-  <div class="markdown level1 summary"><p>Sets remote port.</p>
+  <div class="markdown level1 summary"><p>Overrides the remote port for Standard mode. Ignored when Scramble or DCO is enabled.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
   <h5 class="decalaration">Declaration</h5>
@@ -666,7 +805,7 @@
       <tr>
         <td><span class="xref">System.UInt16</span></td>
         <td><span class="parametername">port</span></td>
-        <td><p>The port.</p>
+        <td><p>The remote port to connect to.</p>
 </td>
       </tr>
     </tbody>
@@ -691,7 +830,7 @@
   
   <a id="VpnSDK_OpenVpnConnectionConfigurationBuilder_SetScramble_" data-uid="VpnSDK.OpenVpnConnectionConfigurationBuilder.SetScramble*"></a>
   <h4 id="VpnSDK_OpenVpnConnectionConfigurationBuilder_SetScramble_System_Boolean_" data-uid="VpnSDK.OpenVpnConnectionConfigurationBuilder.SetScramble(System.Boolean)">SetScramble(Boolean)</h4>
-  <div class="markdown level1 summary"><p>Sets whether to use XOR-based traffic scrambling or not.</p>
+  <div class="markdown level1 summary"><p>Sets whether to use XOR-based traffic scrambling.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
   <h5 class="decalaration">Declaration</h5>
@@ -711,7 +850,7 @@
       <tr>
         <td><span class="xref">System.Boolean</span></td>
         <td><span class="parametername">scramble</span></td>
-        <td><p>if set to <code>true</code> traffic scrambling is enabled.</p>
+        <td><p>If <code>true</code>, enables scramble mode.</p>
 </td>
       </tr>
     </tbody>
@@ -732,6 +871,19 @@
       </tr>
     </tbody>
   </table>
+  
+  
+  <a id="VpnSDK_OpenVpnConnectionConfigurationBuilder_Validate_" data-uid="VpnSDK.OpenVpnConnectionConfigurationBuilder.Validate*"></a>
+  <h4 id="VpnSDK_OpenVpnConnectionConfigurationBuilder_Validate" data-uid="VpnSDK.OpenVpnConnectionConfigurationBuilder.Validate">Validate()</h4>
+  <div class="markdown level1 summary"><p>Validates the configuration, throwing exceptions for invalid settings when double hop is enabled.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void Validate()</code></pre>
+  </div>
+  <h5 class="overrides">Overrides</h5>
+  <div><a class="xref" href="VpnSDK.ConnectionConfigurationBuilderBase.html#VpnSDK_ConnectionConfigurationBuilderBase_Validate">ConnectionConfigurationBuilderBase.Validate()</a></div>
 </article>
           </div>
           

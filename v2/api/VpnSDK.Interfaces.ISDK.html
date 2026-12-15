@@ -130,6 +130,9 @@
                             <a href="VpnSDK.DataTransferEventArgs.html" title="DataTransferEventArgs" class="">DataTransferEventArgs</a>
                           </li>
                           <li class="">
+                            <a href="VpnSDK.DcoNotSupportedException.html" title="DcoNotSupportedException" class="">DcoNotSupportedException</a>
+                          </li>
+                          <li class="">
                             <a href="VpnSDK.DnsConfigurationException.html" title="DnsConfigurationException" class="">DnsConfigurationException</a>
                           </li>
                           <li class="">
@@ -178,7 +181,13 @@
                             <a href="VpnSDK.OAuthException.html" title="OAuthException" class="">OAuthException</a>
                           </li>
                           <li class="">
+                            <a href="VpnSDK.OpenVPNAdapterException.html" title="OpenVPNAdapterException" class="">OpenVPNAdapterException</a>
+                          </li>
+                          <li class="">
                             <a href="VpnSDK.OpenVpnConnectionConfigurationBuilder.html" title="OpenVpnConnectionConfigurationBuilder" class="">OpenVpnConnectionConfigurationBuilder</a>
+                          </li>
+                          <li class="">
+                            <a href="VpnSDK.QuantumEncryptionKeyExchangeException.html" title="QuantumEncryptionKeyExchangeException" class="">QuantumEncryptionKeyExchangeException</a>
                           </li>
                           <li class="">
                             <a href="VpnSDK.RasConnectionConfigurationBuilder.html" title="RasConnectionConfigurationBuilder" class="">RasConnectionConfigurationBuilder</a>
@@ -295,6 +304,9 @@
                             <a href="VpnSDK.DTO.OpenVpnConfiguration.html" title="OpenVpnConfiguration" class="">OpenVpnConfiguration</a>
                           </li>
                           <li class="">
+                            <a href="VpnSDK.DTO.QuantumEncryptionDiagnostics.html" title="QuantumEncryptionDiagnostics" class="">QuantumEncryptionDiagnostics</a>
+                          </li>
+                          <li class="">
                             <a href="VpnSDK.DTO.RasConfiguration.html" title="RasConfiguration" class="">RasConfiguration</a>
                           </li>
                           <li class="">
@@ -341,6 +353,9 @@
                           </li>
                           <li class="">
                             <a href="VpnSDK.Enums.OpenVpnCipherType.html" title="OpenVpnCipherType" class="">OpenVpnCipherType</a>
+                          </li>
+                          <li class="">
+                            <a href="VpnSDK.Enums.OpenVpnConnectionMode.html" title="OpenVpnConnectionMode" class="">OpenVpnConnectionMode</a>
                           </li>
                           <li class="">
                             <a href="VpnSDK.Enums.OpenVpnLogLevel.html" title="OpenVpnLogLevel" class="">OpenVpnLogLevel</a>
@@ -637,6 +652,32 @@ If this property is <code>true</code>, the local adapters won&apos;t be banned. 
         <td><span class="xref">NetworkGeolocation</span></td>
         <td><p>The current network geolocation when established, else <span class="xref">null</span>.</p>
 </td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
+  <a id="VpnSDK_Interfaces_ISDK_DcoDriverDescription_" data-uid="VpnSDK.Interfaces.ISDK.DcoDriverDescription*"></a>
+  <h4 id="VpnSDK_Interfaces_ISDK_DcoDriverDescription" data-uid="VpnSDK.Interfaces.ISDK.DcoDriverDescription">DcoDriverDescription</h4>
+  <div class="markdown level1 summary"><p>Gets the DCO (Data Channel Offload) driver device description.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">string DcoDriverDescription { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.String</span></td>
+        <td></td>
       </tr>
     </tbody>
   </table>
@@ -1012,6 +1053,58 @@ This collection is populated from the /servers/dedicated-ip endpoint.</p>
   </table>
   
   
+  <a id="VpnSDK_Interfaces_ISDK_OpenVpnDcoDriverInstalled_" data-uid="VpnSDK.Interfaces.ISDK.OpenVpnDcoDriverInstalled*"></a>
+  <h4 id="VpnSDK_Interfaces_ISDK_OpenVpnDcoDriverInstalled" data-uid="VpnSDK.Interfaces.ISDK.OpenVpnDcoDriverInstalled">OpenVpnDcoDriverInstalled</h4>
+  <div class="markdown level1 summary"><p>Gets a value indicating whether the DCO driver is installed.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">bool OpenVpnDcoDriverInstalled { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
+  <a id="VpnSDK_Interfaces_ISDK_OpenVpnTapDriverInstalled_" data-uid="VpnSDK.Interfaces.ISDK.OpenVpnTapDriverInstalled*"></a>
+  <h4 id="VpnSDK_Interfaces_ISDK_OpenVpnTapDriverInstalled" data-uid="VpnSDK.Interfaces.ISDK.OpenVpnTapDriverInstalled">OpenVpnTapDriverInstalled</h4>
+  <div class="markdown level1 summary"><p>Gets a value indicating whether the TAP driver is installed.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">bool OpenVpnTapDriverInstalled { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
   <a id="VpnSDK_Interfaces_ISDK_SplitTunnelAllowedApps_" data-uid="VpnSDK.Interfaces.ISDK.SplitTunnelAllowedApps*"></a>
   <h4 id="VpnSDK_Interfaces_ISDK_SplitTunnelAllowedApps" data-uid="VpnSDK.Interfaces.ISDK.SplitTunnelAllowedApps">SplitTunnelAllowedApps</h4>
   <div class="markdown level1 summary"><p>Gets or sets the list of allowed applications for split tunneling.</p>
@@ -1092,7 +1185,7 @@ This collection is populated from the /servers/dedicated-ip endpoint.</p>
   
   <a id="VpnSDK_Interfaces_ISDK_TapDriverDescription_" data-uid="VpnSDK.Interfaces.ISDK.TapDriverDescription*"></a>
   <h4 id="VpnSDK_Interfaces_ISDK_TapDriverDescription" data-uid="VpnSDK.Interfaces.ISDK.TapDriverDescription">TapDriverDescription</h4>
-  <div class="markdown level1 summary"><p>Gets a value of driver description.</p>
+  <div class="markdown level1 summary"><p>Gets the TAP driver device description.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
   <h5 class="decalaration">Declaration</h5>
@@ -1263,6 +1356,21 @@ A lower metric value indicates a higher priority.</p>
         <td><p>VPN authorization failed. Please try connecting to a different location.</p>
 </td>
       </tr>
+      <tr>
+        <td><a class="xref" href="VpnSDK.TapAdapterException.html">TapAdapterException</a></td>
+        <td><p>TAP adapter is not installed or failed to initialize.</p>
+</td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="VpnSDK.DcoNotSupportedException.html">DcoNotSupportedException</a></td>
+        <td><p>DCO driver is not supported on this system.</p>
+</td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="VpnSDK.ConnectionException.html">ConnectionException</a></td>
+        <td><p>Every candidate server (and, if automatic protocol was used, every configured protocol) failed to connect. If a WireGuard post-quantum key exchange failure contributed to the failure, a <a class="xref" href="VpnSDK.QuantumEncryptionKeyExchangeException.html">QuantumEncryptionKeyExchangeException</a> is attached as the <see cref="!:Exception.InnerException"></see>.</p>
+</td>
+      </tr>
     </tbody>
   </table>
   
@@ -1354,6 +1462,21 @@ A lower metric value indicates a higher priority.</p>
       <tr>
         <td><a class="xref" href="VpnSDK.VPNAuthenticationException.html">VPNAuthenticationException</a></td>
         <td><p>VPN authorization failed. Please try connecting to a different location.</p>
+</td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="VpnSDK.TapAdapterException.html">TapAdapterException</a></td>
+        <td><p>TAP adapter is not installed or failed to initialize.</p>
+</td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="VpnSDK.DcoNotSupportedException.html">DcoNotSupportedException</a></td>
+        <td><p>DCO driver is not supported on this system.</p>
+</td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="VpnSDK.ConnectionException.html">ConnectionException</a></td>
+        <td><p>Every candidate server (and, if automatic protocol was used, every configured protocol) failed to connect. If a WireGuard post-quantum key exchange failure contributed to the failure, a <a class="xref" href="VpnSDK.QuantumEncryptionKeyExchangeException.html">QuantumEncryptionKeyExchangeException</a> is attached as the <see cref="!:Exception.InnerException"></see>.</p>
 </td>
       </tr>
     </tbody>
@@ -1453,6 +1576,21 @@ If it fails to connect, SDK will try the next protocol configuration in the list
         <td><p>VPN authorization failed. Please try connecting to a different location.</p>
 </td>
       </tr>
+      <tr>
+        <td><a class="xref" href="VpnSDK.TapAdapterException.html">TapAdapterException</a></td>
+        <td><p>TAP adapter is not installed or failed to initialize.</p>
+</td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="VpnSDK.DcoNotSupportedException.html">DcoNotSupportedException</a></td>
+        <td><p>DCO driver is not supported on this system.</p>
+</td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="VpnSDK.ConnectionException.html">ConnectionException</a></td>
+        <td><p>Every candidate server (and, if automatic protocol was used, every configured protocol) failed to connect. If a WireGuard post-quantum key exchange failure contributed to the failure, a <a class="xref" href="VpnSDK.QuantumEncryptionKeyExchangeException.html">QuantumEncryptionKeyExchangeException</a> is attached as the <see cref="!:Exception.InnerException"></see>.</p>
+</td>
+      </tr>
     </tbody>
   </table>
   
@@ -1546,6 +1684,21 @@ If it fails to connect, SDK will try the next protocol configuration in the list
         <td><p>VPN authorization failed. Please try connecting to a different location.</p>
 </td>
       </tr>
+      <tr>
+        <td><a class="xref" href="VpnSDK.TapAdapterException.html">TapAdapterException</a></td>
+        <td><p>TAP adapter is not installed or failed to initialize.</p>
+</td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="VpnSDK.DcoNotSupportedException.html">DcoNotSupportedException</a></td>
+        <td><p>DCO driver is not supported on this system.</p>
+</td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="VpnSDK.ConnectionException.html">ConnectionException</a></td>
+        <td><p>Every candidate server (and, if automatic protocol was used, every configured protocol) failed to connect. If a WireGuard post-quantum key exchange failure contributed to the failure, a <a class="xref" href="VpnSDK.QuantumEncryptionKeyExchangeException.html">QuantumEncryptionKeyExchangeException</a> is attached as the <see cref="!:Exception.InnerException"></see>.</p>
+</td>
+      </tr>
     </tbody>
   </table>
   
@@ -1571,6 +1724,28 @@ If it fails to connect, SDK will try the next protocol configuration in the list
       <tr>
         <td><span class="xref">Task</span></td>
         <td><p>A <span class="xref">System.Threading.Tasks.Task</span>.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 id="VpnSDK_Interfaces_ISDK_Disconnect_remarks">Remarks</h5>
+  <div class="markdown level1 remarks"><p>Every active protocol is torn down, even if one of them fails, and the status always ends as Disconnected.
+If the WireGuard tunnel couldn&apos;t be torn down (its teardown failed, or it is still active afterwards), that
+error is rethrown after that; the tunnel may still be up, and the next call retries it. Teardown failures of
+other protocols are logged and not thrown.</p>
+</div>
+  <h5 class="exceptions">Exceptions</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Condition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.TimeoutException</span></td>
+        <td><p>An in-progress WireGuard teardown held the tunnel for more than 30 seconds. Disconnected was still raised.</p>
 </td>
       </tr>
     </tbody>
@@ -1772,6 +1947,57 @@ If it fails to connect, SDK will try the next protocol configuration in the list
       <tr>
         <td><span class="xref">Task</span>&lt;<span class="xref">IReadOnlyCollection</span>&lt;<span class="xref">UserEntitlement</span>&gt;&gt;</td>
         <td><p>A read-only collection of entitlements the user has access to. Returns an empty collection if the call fails.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
+  <a id="VpnSDK_Interfaces_ISDK_InstallDcoDriver_" data-uid="VpnSDK.Interfaces.ISDK.InstallDcoDriver*"></a>
+  <h4 id="VpnSDK_Interfaces_ISDK_InstallDcoDriver" data-uid="VpnSDK.Interfaces.ISDK.InstallDcoDriver">InstallDcoDriver()</h4>
+  <div class="markdown level1 summary"><p>Installs the OpenVPN DCO (Data Channel Offload) driver.
+Requires Windows 10 20H1 (build 19041) or higher running in a 64-bit process.
+x86 processes are not supported regardless of OS architecture.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">Task&lt;DriverInstallResult&gt; InstallDcoDriver()</code></pre>
+  </div>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Task</span>&lt;<span class="xref">DriverInstallResult</span>&gt;</td>
+        <td><p>Task&lt;DriverInstallResult&gt;.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="exceptions">Exceptions</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Condition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="VpnSDK.NotElevatedException.html">NotElevatedException</a></td>
+        <td><p>Thrown when the running process is not elevated.</p>
+</td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="VpnSDK.DcoNotSupportedException.html">DcoNotSupportedException</a></td>
+        <td><p>Thrown when DCO is not supported: OS version below Windows 10 20H1 (build 19041),
+or the hosting process is 32-bit (x86) — including a 32-bit process on a 64-bit OS.</p>
 </td>
       </tr>
     </tbody>
@@ -2095,6 +2321,10 @@ Before doing this type of log in, SDK does branding API request using a slug/bra
       </tr>
     </tbody>
   </table>
+  <h5 id="VpnSDK_Interfaces_ISDK_Logout_remarks">Remarks</h5>
+  <div class="markdown level1 remarks"><p>The logout always completes. If disconnecting the active connection failed, that error is rethrown
+afterwards (see <a class="xref" href="VpnSDK.Interfaces.ISDK.html#VpnSDK_Interfaces_ISDK_Disconnect">Disconnect()</a>): the tunnel may still be up.</p>
+</div>
   
   
   <a id="VpnSDK_Interfaces_ISDK_RefreshDedicatedIpServerLocations_" data-uid="VpnSDK.Interfaces.ISDK.RefreshDedicatedIpServerLocations*"></a>
@@ -2396,6 +2626,49 @@ If it false is returned, then you tried to call the task twice or more times wit
   </table>
   
   
+  <a id="VpnSDK_Interfaces_ISDK_UninstallDcoDriver_" data-uid="VpnSDK.Interfaces.ISDK.UninstallDcoDriver*"></a>
+  <h4 id="VpnSDK_Interfaces_ISDK_UninstallDcoDriver" data-uid="VpnSDK.Interfaces.ISDK.UninstallDcoDriver">UninstallDcoDriver()</h4>
+  <div class="markdown level1 summary"><p>Uninstalls the OpenVPN DCO driver.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">Task&lt;DriverUninstallResult&gt; UninstallDcoDriver()</code></pre>
+  </div>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Task</span>&lt;<span class="xref">DriverUninstallResult</span>&gt;</td>
+        <td><p>Task&lt;DriverUninstallResult&gt;.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="exceptions">Exceptions</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Condition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="VpnSDK.NotElevatedException.html">NotElevatedException</a></td>
+        <td><p>Thrown when the running process is not elevated.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
   <a id="VpnSDK_Interfaces_ISDK_UninstallSplitTunnelDriverService_" data-uid="VpnSDK.Interfaces.ISDK.UninstallSplitTunnelDriverService*"></a>
   <h4 id="VpnSDK_Interfaces_ISDK_UninstallSplitTunnelDriverService_System_Boolean_" data-uid="VpnSDK.Interfaces.ISDK.UninstallSplitTunnelDriverService(System.Boolean)">UninstallSplitTunnelDriverService(Boolean)</h4>
   <div class="markdown level1 summary"><p>Uninstall split tunnel driver service.</p>
@@ -2596,6 +2869,31 @@ If it false is returned, then you tried to call the task twice or more times wit
   </table>
   
   
+  <h4 id="VpnSDK_Interfaces_ISDK_DcoDeviceInstallationStatusChanged" data-uid="VpnSDK.Interfaces.ISDK.DcoDeviceInstallationStatusChanged">DcoDeviceInstallationStatusChanged</h4>
+  <div class="markdown level1 summary"><p>Occurs when the DCO device installation status changed.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">event SDKOperationEventHandler DcoDeviceInstallationStatusChanged</code></pre>
+  </div>
+  <h5 class="eventType">Event Type</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="VpnSDK.SDKOperationEventHandler.html">SDKOperationEventHandler</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
   <h4 id="VpnSDK_Interfaces_ISDK_DedicatedIpServerLocationsRefreshStatusChanged" data-uid="VpnSDK.Interfaces.ISDK.DedicatedIpServerLocationsRefreshStatusChanged">DedicatedIpServerLocationsRefreshStatusChanged</h4>
   <div class="markdown level1 summary"><p>Occurs whenever the dedicated IP server locations are being refreshed.</p>
 </div>
@@ -2647,7 +2945,11 @@ If it false is returned, then you tried to call the task twice or more times wit
   
   
   <h4 id="VpnSDK_Interfaces_ISDK_ErrorRaised" data-uid="VpnSDK.Interfaces.ISDK.ErrorRaised">ErrorRaised</h4>
-  <div class="markdown level1 summary"><p>Fires when an error happens on VPN connection or during REST API request.</p>
+  <div class="markdown level1 summary"><p>Fires when an error happens on VPN connection or during REST API request.
+A <a class="xref" href="VpnSDK.DTO.ConnectionError.html">ConnectionError</a> usually means the current connection attempt failed and the next one is
+tried. One whose <code>SystemException.Data</code> contains <code>PqcCleanupPending</code> is followed by Connected
+instead: after a post-quantum failure (the key exchange, or lifting the traffic block) the tunnel couldn&apos;t be
+torn down, so the connection stays up with traffic blocked until Disconnect.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
   <h5 class="decalaration">Declaration</h5>
@@ -2690,6 +2992,36 @@ If it false is returned, then you tried to call the task twice or more times wit
     <tbody>
       <tr>
         <td><a class="xref" href="VpnSDK.SDKEventHandler-1.html">SDKEventHandler</a>&lt;<span class="xref">RefreshLocationListStatus</span>&gt;</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
+  <h4 id="VpnSDK_Interfaces_ISDK_QuantumEncryptionStatusChanged" data-uid="VpnSDK.Interfaces.ISDK.QuantumEncryptionStatusChanged">QuantumEncryptionStatusChanged</h4>
+  <div class="markdown level1 summary"><p>Fires as the post-quantum key exchange for a WireGuard PQC connection starts, completes, or fails.
+On failure the exception carries, in <code>Exception.Data</code>, the id of the server it failed on under
+<a class="xref" href="VpnSDK.DTO.QuantumEncryptionDiagnostics.html#VpnSDK_DTO_QuantumEncryptionDiagnostics_ServerIdKey">ServerIdKey</a> and the step that failed under
+<a class="xref" href="VpnSDK.DTO.QuantumEncryptionDiagnostics.html#VpnSDK_DTO_QuantumEncryptionDiagnostics_PqcRequestKey">PqcRequestKey</a>. When the whole connect fails, the last PQC failure
+is also on <a class="xref" href="VpnSDK.ConnectionException.html#VpnSDK_ConnectionException_QuantumEncryptionError">QuantumEncryptionError</a>, with the keys on its inner exception. Read
+the keys from the exception rather than from the active connection: the SDK may be on another server by then.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">event SDKOperationEventHandler&lt;Exception&gt; QuantumEncryptionStatusChanged</code></pre>
+  </div>
+  <h5 class="eventType">Event Type</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="VpnSDK.SDKOperationEventHandler-1.html">SDKOperationEventHandler</a>&lt;<span class="xref">Exception</span>&gt;</td>
         <td></td>
       </tr>
     </tbody>

@@ -130,6 +130,9 @@
                             <a href="VpnSDK.DataTransferEventArgs.html" title="DataTransferEventArgs" class="">DataTransferEventArgs</a>
                           </li>
                           <li class="">
+                            <a href="VpnSDK.DcoNotSupportedException.html" title="DcoNotSupportedException" class="">DcoNotSupportedException</a>
+                          </li>
+                          <li class="">
                             <a href="VpnSDK.DnsConfigurationException.html" title="DnsConfigurationException" class="">DnsConfigurationException</a>
                           </li>
                           <li class="">
@@ -178,7 +181,13 @@
                             <a href="VpnSDK.OAuthException.html" title="OAuthException" class="">OAuthException</a>
                           </li>
                           <li class="">
+                            <a href="VpnSDK.OpenVPNAdapterException.html" title="OpenVPNAdapterException" class="">OpenVPNAdapterException</a>
+                          </li>
+                          <li class="">
                             <a href="VpnSDK.OpenVpnConnectionConfigurationBuilder.html" title="OpenVpnConnectionConfigurationBuilder" class="">OpenVpnConnectionConfigurationBuilder</a>
+                          </li>
+                          <li class="">
+                            <a href="VpnSDK.QuantumEncryptionKeyExchangeException.html" title="QuantumEncryptionKeyExchangeException" class="">QuantumEncryptionKeyExchangeException</a>
                           </li>
                           <li class="">
                             <a href="VpnSDK.RasConnectionConfigurationBuilder.html" title="RasConnectionConfigurationBuilder" class="">RasConnectionConfigurationBuilder</a>
@@ -295,6 +304,9 @@
                             <a href="VpnSDK.DTO.OpenVpnConfiguration.html" title="OpenVpnConfiguration" class="active">OpenVpnConfiguration</a>
                           </li>
                           <li class="">
+                            <a href="VpnSDK.DTO.QuantumEncryptionDiagnostics.html" title="QuantumEncryptionDiagnostics" class="">QuantumEncryptionDiagnostics</a>
+                          </li>
+                          <li class="">
                             <a href="VpnSDK.DTO.RasConfiguration.html" title="RasConfiguration" class="">RasConfiguration</a>
                           </li>
                           <li class="">
@@ -341,6 +353,9 @@
                           </li>
                           <li class="">
                             <a href="VpnSDK.Enums.OpenVpnCipherType.html" title="OpenVpnCipherType" class="">OpenVpnCipherType</a>
+                          </li>
+                          <li class="">
+                            <a href="VpnSDK.Enums.OpenVpnConnectionMode.html" title="OpenVpnConnectionMode" class="">OpenVpnConnectionMode</a>
                           </li>
                           <li class="">
                             <a href="VpnSDK.Enums.OpenVpnLogLevel.html" title="OpenVpnLogLevel" class="">OpenVpnLogLevel</a>
@@ -448,7 +463,7 @@
   <h6><strong>Assembly</strong>: cs.temp.dll.dll</h6>
   <h5 id="VpnSDK_DTO_OpenVpnConfiguration_syntax">Syntax</h5>
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public class OpenVpnConfiguration</code></pre>
+    <pre><code class="lang-csharp hljs">public class OpenVpnConfiguration : IDriverManagerConfiguration</code></pre>
   </div>
   <h3 id="constructors">Constructors
   </h3>
@@ -513,6 +528,116 @@
     <tbody>
       <tr>
         <td><span class="xref">Dictionary</span>&lt;<span class="xref">System.String</span>, <span class="xref">System.String</span>[]&gt;</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
+  <a id="VpnSDK_DTO_OpenVpnConfiguration_DcoDeviceDescription_" data-uid="VpnSDK.DTO.OpenVpnConfiguration.DcoDeviceDescription*"></a>
+  <h4 id="VpnSDK_DTO_OpenVpnConfiguration_DcoDeviceDescription" data-uid="VpnSDK.DTO.OpenVpnConfiguration.DcoDeviceDescription">DcoDeviceDescription</h4>
+  <div class="markdown level1 summary"><p>Gets or sets the DCO driver device description.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string DcoDeviceDescription { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.String</span></td>
+        <td><p>The DCO device description.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
+  <a id="VpnSDK_DTO_OpenVpnConfiguration_DcoDeviceFriendlyName_" data-uid="VpnSDK.DTO.OpenVpnConfiguration.DcoDeviceFriendlyName*"></a>
+  <h4 id="VpnSDK_DTO_OpenVpnConfiguration_DcoDeviceFriendlyName" data-uid="VpnSDK.DTO.OpenVpnConfiguration.DcoDeviceFriendlyName">DcoDeviceFriendlyName</h4>
+  <div class="markdown level1 summary"><p>Gets or sets the DCO device friendly name which shown in system&apos;s device manager.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string DcoDeviceFriendlyName { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.String</span></td>
+        <td><p>The DCO device friendly name.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
+  <a id="VpnSDK_DTO_OpenVpnConfiguration_DcoHardwareId_" data-uid="VpnSDK.DTO.OpenVpnConfiguration.DcoHardwareId*"></a>
+  <h4 id="VpnSDK_DTO_OpenVpnConfiguration_DcoHardwareId" data-uid="VpnSDK.DTO.OpenVpnConfiguration.DcoHardwareId">DcoHardwareId</h4>
+  <div class="markdown level1 summary"><p>Gets or sets the DCO (Data Channel Offload) driver hardware id.
+Used as the devcon device name for the DCO driver.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string DcoHardwareId { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.String</span></td>
+        <td><p>OpenVPN DCO driver hardware id.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
+  <a id="VpnSDK_DTO_OpenVpnConfiguration_DriverAlias_" data-uid="VpnSDK.DTO.OpenVpnConfiguration.DriverAlias*"></a>
+  <h4 id="VpnSDK_DTO_OpenVpnConfiguration_DriverAlias" data-uid="VpnSDK.DTO.OpenVpnConfiguration.DriverAlias">DriverAlias</h4>
+  <div class="markdown level1 summary"><p>Gets or sets the brand name used as the driver folder alias (e.g. &quot;wlvpn&quot;).
+Determines the subdirectory under the OpenVPN folder where driver files are located:
+TAP at <code>&lt;alias&gt;/Drivers/&lt;arch&gt;</code>, binaries at <code>&lt;alias&gt;/bin/&lt;arch&gt;</code>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string DriverAlias { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.String</span></td>
         <td></td>
       </tr>
     </tbody>
@@ -626,14 +751,14 @@
   </table>
   
   
-  <a id="VpnSDK_DTO_OpenVpnConfiguration_PreferredTapAdapter_" data-uid="VpnSDK.DTO.OpenVpnConfiguration.PreferredTapAdapter*"></a>
-  <h4 id="VpnSDK_DTO_OpenVpnConfiguration_PreferredTapAdapter" data-uid="VpnSDK.DTO.OpenVpnConfiguration.PreferredTapAdapter">PreferredTapAdapter</h4>
-  <div class="markdown level1 summary"><p>Gets or sets the TapAdapter to use on connection.</p>
+  <a id="VpnSDK_DTO_OpenVpnConfiguration_TapDeviceDescription_" data-uid="VpnSDK.DTO.OpenVpnConfiguration.TapDeviceDescription*"></a>
+  <h4 id="VpnSDK_DTO_OpenVpnConfiguration_TapDeviceDescription" data-uid="VpnSDK.DTO.OpenVpnConfiguration.TapDeviceDescription">TapDeviceDescription</h4>
+  <div class="markdown level1 summary"><p>Gets or sets the TAP driver device description.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
   <h5 class="decalaration">Declaration</h5>
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public OpenVpnTapAdapter PreferredTapAdapter { get; set; }</code></pre>
+    <pre><code class="lang-csharp hljs">public string TapDeviceDescription { get; set; }</code></pre>
   </div>
   <h5 class="propertyValue">Property Value</h5>
   <table class="table table-bordered table-striped table-condensed">
@@ -645,7 +770,7 @@
     </thead>
     <tbody>
       <tr>
-        <td><span class="xref">OpenVpnTapAdapter</span></td>
+        <td><span class="xref">System.String</span></td>
         <td></td>
       </tr>
     </tbody>
@@ -674,6 +799,33 @@
         <td><span class="xref">System.String</span></td>
         <td><p>The TAP device friendly name.</p>
 </td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
+  <a id="VpnSDK_DTO_OpenVpnConfiguration_TapHardwareId_" data-uid="VpnSDK.DTO.OpenVpnConfiguration.TapHardwareId*"></a>
+  <h4 id="VpnSDK_DTO_OpenVpnConfiguration_TapHardwareId" data-uid="VpnSDK.DTO.OpenVpnConfiguration.TapHardwareId">TapHardwareId</h4>
+  <div class="markdown level1 summary"><p>Gets or sets the TAP driver hardware id (e.g. &quot;tapwlvpn&quot;). Used to locate
+the driver .sys file and as the devcon device name.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string TapHardwareId { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.String</span></td>
+        <td></td>
       </tr>
     </tbody>
   </table>
